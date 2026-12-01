@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Calibri, Arial, sans-serif"
+  data-pptx-master="ivory_editorial_master" data-pptx-master-name="Ivory Editorial"
+  data-pptx-layout="closing" data-pptx-layout-name="Executive Closing">
+  <rect id="editorial-master-background" x="0" y="0" width="1280" height="720" fill="#183642"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="editorial-master-left-bar" x="0" y="0" width="14" height="720" fill="#C2410C"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="editorial-master-top-rule" x1="80" y1="64" x2="1200" y2="64" stroke="#FAF8F5"
+    stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="editorial-master-bottom-rule" x1="80" y1="656" x2="1200" y2="656" stroke="#FAF8F5"
+    stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <rect id="closing-center-bar" x="592" y="220" width="96" height="4" fill="#C2410C"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="closing-divider" x1="360" y1="448" x2="920" y2="448" stroke="#FAF8F5"
+    stroke-opacity="0.25" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="closing-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="200 248 880 112">
+    <text id="closing-title-carrier" data-pptx-carrier="true"
+      x="640" y="318" text-anchor="middle" fill="#FAF8F5" font-size="48" font-weight="700">{{THANK_YOU}}</text>
+  </g>
+  <g id="closing-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1"
+    data-pptx-bounds="240 372 800 60">
+    <text id="closing-msg-carrier" data-pptx-carrier="true"
+      x="640" y="408" text-anchor="middle" fill="#D6E2E7" font-size="22">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="closing-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="240 472 800 64">
+    <text id="closing-contact-carrier" data-pptx-carrier="true"
+      x="640" y="510" text-anchor="middle" fill="#FAF8F5" font-size="18">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

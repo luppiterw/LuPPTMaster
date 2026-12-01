@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="modular_bento_master" data-pptx-master-name="Modular Bento" data-pptx-layout="bento_kpi_grid" data-pptx-layout-name="Three-KPI Strip and Canvas" font-family="Arial, sans-serif">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="master-outer-frame" x="32" y="24" width="1216" height="672" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false" />
+
+  <rect id="kpi-header-bar" x="56" y="44" width="1168" height="84" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="kpi-tile-1" x="56" y="148" width="376" height="148" rx="16" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="kpi-tile-2" x="452" y="148" width="376" height="148" rx="16" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="kpi-tile-3" x="848" y="148" width="376" height="148" rx="16" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="kpi-evidence-canvas" x="56" y="316" width="1168" height="348" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+
+  <g id="kpi-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 56 980 60">
+    <text id="kpi-title-carrier" data-pptx-carrier="true" x="84" y="94" fill="#1E293B" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="kpi-1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="84 172 320 100">
+    <text id="kpi-1-carrier" data-pptx-carrier="true" x="84" y="216" fill="#1E293B" font-size="24" font-weight="700">{{KPI_1}}</text>
+  </g>
+  <g id="kpi-2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="480 172 320 100">
+    <text id="kpi-2-carrier" data-pptx-carrier="true" x="480" y="216" fill="#1E293B" font-size="24" font-weight="700">{{KPI_2}}</text>
+  </g>
+  <g id="kpi-3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="876 172 320 100">
+    <text id="kpi-3-carrier" data-pptx-carrier="true" x="876" y="216" fill="#1E293B" font-size="24" font-weight="700">{{KPI_3}}</text>
+  </g>
+  <g id="kpi-content-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="84 344 1112 292">
+    <text id="kpi-content-carrier" data-pptx-carrier="true" x="84" y="376" fill="#64748B" font-size="20">{{CONTENT_AREA}}</text>
+  </g>
+  <g id="kpi-page-num-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1108 66 92 40">
+    <text id="kpi-page-num-carrier" data-pptx-carrier="true" x="1200" y="91" text-anchor="end" fill="#64748B" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>

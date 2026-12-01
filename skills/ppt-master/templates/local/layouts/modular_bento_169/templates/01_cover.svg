@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="modular_bento_master" data-pptx-master-name="Modular Bento" data-pptx-layout="bento_cover" data-pptx-layout-name="Bento Cover" font-family="Arial, sans-serif">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="master-outer-frame" x="32" y="24" width="1216" height="672" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false" />
+
+  <rect id="cover-main-tile" x="56" y="56" width="768" height="608" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="cover-visual-tile" x="844" y="56" width="380" height="388" rx="18" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="cover-meta-tile" x="844" y="464" width="380" height="200" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="cover-pill" x="96" y="108" width="72" height="8" rx="4" fill="#94A3B8" data-pptx-layer="layout" data-pptx-editable="false" />
+  <circle id="cover-ring-outer" cx="1034" cy="250" r="108" fill="none" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <circle id="cover-ring-inner" cx="1034" cy="250" r="54" fill="#DDE4EE" data-pptx-layer="layout" data-pptx-editable="false" />
+
+  <g id="cover-title-slot" data-pptx-placeholder="title" data-pptx-bounds="96 156 688 180">
+    <text id="cover-title-carrier" data-pptx-carrier="true" x="96" y="216" fill="#1E293B" font-size="50" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="cover-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="96 356 688 120">
+    <text id="cover-subtitle-carrier" data-pptx-carrier="true" x="96" y="392" fill="#64748B" font-size="24">{{SUBTITLE}}</text>
+  </g>
+  <g id="cover-author-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="876 500 316 72">
+    <text id="cover-author-carrier" data-pptx-carrier="true" x="876" y="532" fill="#334155" font-size="20" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="cover-date-slot" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="876 584 316 48">
+    <text id="cover-date-carrier" data-pptx-carrier="true" x="876" y="612" fill="#64748B" font-size="16">{{DATE}}</text>
+  </g>
+</svg>
