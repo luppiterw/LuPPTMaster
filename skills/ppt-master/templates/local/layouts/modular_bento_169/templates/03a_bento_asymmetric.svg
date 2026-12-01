@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="modular_bento_master" data-pptx-master-name="Modular Bento" data-pptx-layout="bento_asymmetric" data-pptx-layout-name="Asymmetric Hero and Rail" font-family="Arial, sans-serif">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="master-outer-frame" x="32" y="24" width="1216" height="672" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false" />
+
+  <rect id="asym-header-bar" x="56" y="44" width="1168" height="84" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="asym-main-canvas" x="56" y="148" width="768" height="516" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="asym-rail-top" x="844" y="148" width="380" height="248" rx="16" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="asym-rail-bottom" x="844" y="416" width="380" height="248" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
+
+  <g id="asym-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 56 980 60">
+    <text id="asym-title-carrier" data-pptx-carrier="true" x="84" y="94" fill="#1E293B" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="asym-content-slot" data-pptx-placeholder="object" data-pptx-idx="1" data-pptx-bounds="84 176 712 460">
+    <text id="asym-content-carrier" data-pptx-carrier="true" x="84" y="208" fill="#64748B" font-size="20">{{CONTENT_AREA}}</text>
+  </g>
+  <g id="asym-rail-top-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="872 176 324 192">
+    <text id="asym-rail-top-carrier" data-pptx-carrier="true" x="872" y="206" fill="#334155" font-size="18" font-weight="700">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="asym-rail-bottom-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="872 444 324 192">
+    <text id="asym-rail-bottom-carrier" data-pptx-carrier="true" x="872" y="474" fill="#64748B" font-size="18">{{SIDE_NOTE}}</text>
+  </g>
+  <g id="asym-page-num-slot" data-pptx-placeholder="slide-number" data-pptx-idx="4" data-pptx-bounds="1108 66 92 40">
+    <text id="asym-page-num-carrier" data-pptx-carrier="true" x="1200" y="91" text-anchor="end" fill="#64748B" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>

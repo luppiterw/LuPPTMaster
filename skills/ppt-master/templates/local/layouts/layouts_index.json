@@ -1,0 +1,14 @@
+{
+  "modular_bento_169": {
+    "summary": "Brand-neutral 16:9 Bento modular grid layout system with five reusable PowerPoint Layouts for covers, sections, asymmetric insights, KPI strips, and closings.",
+    "canvas_format": "ppt169",
+    "page_count": 5,
+    "page_types": [
+      "cover",
+      "chapter",
+      "bento_asymmetric",
+      "bento_kpi_grid",
+      "ending"
+    ]
+  }
+}

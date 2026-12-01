@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="modular_bento_master" data-pptx-master-name="Modular Bento" data-pptx-layout="bento_closing" data-pptx-layout-name="Bento Closing" font-family="Arial, sans-serif">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="master-outer-frame" x="32" y="24" width="1216" height="672" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false" />
+
+  <rect id="closing-main-tile" x="56" y="56" width="1168" height="404" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="closing-contact-tile" x="56" y="480" width="1168" height="184" rx="18" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+
+  <g id="closing-title-slot" data-pptx-placeholder="title" data-pptx-bounds="120 180 1040 120">
+    <text id="closing-title-carrier" data-pptx-carrier="true" x="640" y="254" text-anchor="middle" fill="#1E293B" font-size="48" font-weight="700">{{THANK_YOU}}</text>
+  </g>
+  <g id="closing-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="180 312 920 80">
+    <text id="closing-msg-carrier" data-pptx-carrier="true" x="640" y="354" text-anchor="middle" fill="#64748B" font-size="22">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="closing-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="180 528 920 88">
+    <text id="closing-contact-carrier" data-pptx-carrier="true" x="640" y="576" text-anchor="middle" fill="#334155" font-size="20">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

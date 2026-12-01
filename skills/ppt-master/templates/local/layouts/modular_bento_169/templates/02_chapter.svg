@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="modular_bento_master" data-pptx-master-name="Modular Bento" data-pptx-layout="bento_section" data-pptx-layout-name="Bento Section Header" font-family="Arial, sans-serif">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="master-outer-frame" x="32" y="24" width="1216" height="672" rx="20" fill="none" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false" />
+
+  <rect id="section-num-tile" x="56" y="56" width="320" height="608" rx="18" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="section-main-tile" x="396" y="56" width="828" height="608" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+  <line id="section-divider" x1="444" y1="388" x2="1176" y2="388" stroke="#E2E8F0" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false" />
+
+  <g id="section-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="96 256 240 160">
+    <text id="section-num-carrier" data-pptx-carrier="true" x="216" y="356" text-anchor="middle" fill="#334155" font-size="72" font-weight="700">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="section-title-slot" data-pptx-placeholder="title" data-pptx-bounds="444 220 732 132">
+    <text id="section-title-carrier" data-pptx-carrier="true" x="444" y="284" fill="#1E293B" font-size="44" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="section-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="444 416 732 120">
+    <text id="section-desc-carrier" data-pptx-carrier="true" x="444" y="452" fill="#64748B" font-size="22">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

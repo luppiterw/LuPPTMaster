@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="obsidian_content_master" data-pptx-master-name="Obsidian Content"
+  data-pptx-layout="title_content" data-pptx-layout-name="Architecture Content">
+  <rect id="content-master-background" x="0" y="0" width="1280" height="720" fill="#0F172A"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="content-master-top-beam" x="0" y="0" width="1280" height="3" fill="#38BDF8"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="content-master-accent-pill" x="64" y="42" width="6" height="44" rx="3" fill="#38BDF8"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="content-master-header-rule" x1="64" y1="104" x2="1216" y2="104" stroke="#1E293B"
+    stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="content-master-footer-rule" x1="64" y1="674" x2="1216" y2="674" stroke="#1E293B"
+    stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <rect id="content-takeaway-banner" x="64" y="124" width="1152" height="64" rx="10" fill="#131C31"
+    stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="content-takeaway-dot" cx="90" cy="156" r="5" fill="#F59E0B"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="content-workspace-panel" x="64" y="206" width="1152" height="450" rx="14" fill="#131C31"
+    stroke="#1E293B" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="content-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="86 36 900 56">
+    <text id="content-title-carrier" data-pptx-carrier="true"
+      x="86" y="74" fill="#F8FAFC" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="content-section-slot" data-pptx-placeholder="body" data-pptx-idx="1"
+    data-pptx-bounds="1016 44 200 40">
+    <text id="content-section-carrier" data-pptx-carrier="true"
+      x="1216" y="69" text-anchor="end" fill="#38BDF8" font-size="14" font-weight="700">{{SECTION_NAME}}</text>
+  </g>
+  <g id="content-key-message-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="112 134 1080 44">
+    <text id="content-key-message-carrier" data-pptx-carrier="true"
+      x="112" y="162" fill="#E2E8F0" font-size="18">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="content-object-slot" data-pptx-placeholder="object" data-pptx-idx="3"
+    data-pptx-bounds="92 234 1096 394">
+    <text id="content-object-carrier" data-pptx-carrier="true"
+      x="92" y="266" fill="#94A3B8" font-size="20">{{CONTENT_AREA}}</text>
+  </g>
+  <g id="content-page-num-slot" data-pptx-placeholder="slide-number" data-pptx-idx="4"
+    data-pptx-bounds="1124 680 92 32">
+    <text id="content-page-num-carrier" data-pptx-carrier="true"
+      x="1216" y="700" text-anchor="end" fill="#64748B" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>
