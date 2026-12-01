@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Calibri, Arial, sans-serif"
+  data-pptx-master="ivory_editorial_master" data-pptx-master-name="Ivory Editorial"
+  data-pptx-layout="cover" data-pptx-layout-name="Executive Cover">
+  <rect id="editorial-master-background" x="0" y="0" width="1280" height="720" fill="#183642"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="editorial-master-left-bar" x="0" y="0" width="14" height="720" fill="#C2410C"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="editorial-master-top-rule" x1="80" y1="64" x2="1200" y2="64" stroke="#FAF8F5"
+    stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="editorial-master-bottom-rule" x1="80" y1="656" x2="1200" y2="656" stroke="#FAF8F5"
+    stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <rect id="cover-eyebrow-bar" x="96" y="168" width="64" height="5" fill="#C2410C"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-grid-box" x="936" y="112" width="248" height="496" fill="#1F4452"
+    stroke="#FAF8F5" stroke-opacity="0.2" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="cover-grid-h1" x1="936" y1="278" x2="1184" y2="278" stroke="#FAF8F5"
+    stroke-opacity="0.2" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="cover-grid-h2" x1="936" y1="444" x2="1184" y2="444" stroke="#FAF8F5"
+    stroke-opacity="0.2" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="cover-meta-rule" x1="96" y1="516" x2="864" y2="516" stroke="#FAF8F5"
+    stroke-opacity="0.24" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="cover-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="96 204 784 164">
+    <text id="cover-title-carrier" data-pptx-carrier="true"
+      x="96" y="264" fill="#FAF8F5" font-size="48" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="cover-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1"
+    data-pptx-bounds="96 384 784 104">
+    <text id="cover-subtitle-carrier" data-pptx-carrier="true"
+      x="96" y="420" fill="#D6E2E7" font-size="24">{{SUBTITLE}}</text>
+  </g>
+  <g id="cover-author-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="96 540 480 48">
+    <text id="cover-author-carrier" data-pptx-carrier="true"
+      x="96" y="570" fill="#FAF8F5" font-size="20" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="cover-date-slot" data-pptx-placeholder="date" data-pptx-idx="3"
+    data-pptx-bounds="600 540 264 48">
+    <text id="cover-date-carrier" data-pptx-carrier="true"
+      x="864" y="570" text-anchor="end" fill="#D6E2E7" font-size="18">{{DATE}}</text>
+  </g>
+</svg>
