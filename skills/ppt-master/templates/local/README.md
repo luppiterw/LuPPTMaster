@@ -2,7 +2,7 @@
 
 > 中文说明请查阅：[README_CN.md](./README_CN.md)
 
-This directory stores the personal, version-controlled template library maintained on the `custom-templates` branch of [`luppiterw/ppt-master`](https://github.com/luppiterw/ppt-master/tree/custom-templates/skills/ppt-master/templates/local).
+This directory stores the personal, version-controlled template library maintained on the `custom-templates` branch of [`luppiterw/LuPPTMaster`](https://github.com/luppiterw/LuPPTMaster/tree/custom-templates/skills/ppt-master/templates/local).
 
 ## 1. Zero-Conflict Git Architecture
 
@@ -19,7 +19,7 @@ Upstream (`hugohe3/ppt-master`) lists `/skills/ppt-master/templates/local/` in `
 1. **Never edit upstream-tracked files** (including `.gitignore`, `AGENTS.md`, `skills/ppt-master/scripts/**`, or built-in `skills/ppt-master/templates/{brands,styles,layouts,decks}/**`) when managing personal templates.
 2. **Track source text only**: stage `templates/design_spec.md`, `templates/*.svg`, optional `images/*.svg`, `*_index.json`, and `README*.md` via `git add -f`.
 3. **Never stage binary preview exports**: keep `**/exports/*_template_preview.pptx` local-only on disk. Any preview `.pptx` can be regenerated deterministically via `template_preview_pptx.py`.
-4. **Keep Python execution inside the project virtual environment**: use `D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe`.
+4. **Keep Python execution inside the project virtual environment**: use `<workspace-root>/LuPPTMaster/venv/Scripts/python.exe`.
 
 ## 2. Installed Template Catalog (13 Workspaces)
 
@@ -70,15 +70,15 @@ skills/ppt-master/templates/local/
 1. Author or materialize the workspace under `skills/ppt-master/templates/local/<kind_dir>/<id>/` following `skills/ppt-master/workflows/create-template.md`.
 2. Validate with zero errors and zero warnings:
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\svg_quality_checker.py" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\templates\local\<kind_dir>\<id>\templates" --template-mode --canonical-authoring
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\svg_quality_checker.py" "<workspace-root>/LuPPTMaster/skills/ppt-master\templates\local\<kind_dir>\<id>\templates" --template-mode --canonical-authoring
    ```
 3. For `layout` or `deck` workspaces, compile and verify the local review PPTX:
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\template_preview_pptx.py" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\templates\local\<kind_dir>\<id>" --force
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\template_preview_pptx.py" "<workspace-root>/LuPPTMaster/skills/ppt-master\templates\local\<kind_dir>\<id>" --force
    ```
 4. Register in the local index:
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\register_template.py" <id> --kind <brand|style|layout|deck>
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\register_template.py" <id> --kind <brand|style|layout|deck>
    ```
 5. Stage source files only (using `-f` for newly created paths inside `templates/local/`), commit, and push to `custom-templates`:
    ```powershell
@@ -92,7 +92,7 @@ skills/ppt-master/templates/local/
 1. Delete `skills/ppt-master/templates/local/<kind_dir>/<id>/`.
 2. Rebuild that kind's local index:
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\register_template.py" --kind <brand|style|layout|deck> --rebuild-all
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\register_template.py" --kind <brand|style|layout|deck> --rebuild-all
    ```
 3. Commit the removal and updated `*_index.json` on `custom-templates` and push.
 

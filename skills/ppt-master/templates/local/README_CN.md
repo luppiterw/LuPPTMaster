@@ -2,7 +2,7 @@
 
 > English version: [README.md](./README.md)
 
-本目录存放当前仓库（[`luppiterw/ppt-master`](https://github.com/luppiterw/ppt-master/tree/custom-templates/skills/ppt-master/templates/local)）在 **`custom-templates`** 分支上独立维护的个人专属 PPT 模板资产，供团队成员与各类 AI 编程助手（Antigravity / Claude Code / Codex / Cursor）共同遵循。
+本目录存放当前仓库（[`luppiterw/LuPPTMaster`](https://github.com/luppiterw/LuPPTMaster/tree/custom-templates/skills/ppt-master/templates/local)）在 **`custom-templates`** 分支上独立维护的个人专属 PPT 模板资产，供团队成员与各类 AI 编程助手（Antigravity / Claude Code / Codex / Cursor）共同遵循。
 
 ---
 
@@ -26,7 +26,7 @@
 | `luppiterw` | 早期 `v2.3.0` 历史归档备份 | 只读保留，不覆盖 |
 
 > **远端地址说明**：
-> - `origin`：`https://github.com/luppiterw/ppt-master.git`（个人 GitHub 仓库；若终端直连超时，推送时附加 `-c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897`）
+> - `origin`：`https://github.com/luppiterw/LuPPTMaster.git`（个人 GitHub 仓库；若终端直连超时，推送时附加 `-c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897`）
 > - `upstream`：`https://atomgit.com/hugohe3/ppt-master.git`（官方高速镜像，国内直连免代理秒拉）
 
 ---
@@ -61,15 +61,15 @@
 1. 按 [`create-template.md`](../../workflows/create-template.md) 规范在 `skills/ppt-master/templates/local/<类别目录>/<模板ID>/` 下编写或导入模板。
 2. 运行模板模式质量门禁（确保 `0 errors, 0 warnings`）：
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\svg_quality_checker.py" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\templates\local\<类别目录>\<模板ID>\templates" --template-mode --canonical-authoring
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\svg_quality_checker.py" "<workspace-root>/LuPPTMaster/skills/ppt-master\templates\local\<类别目录>\<模板ID>\templates" --template-mode --canonical-authoring
    ```
 3. 若为 `deck` 或 `layout`，生成并回读校验本地 PowerPoint 预览文件：
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\template_preview_pptx.py" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\templates\local\<类别目录>\<模板ID>" --force
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\template_preview_pptx.py" "<workspace-root>/LuPPTMaster/skills/ppt-master\templates\local\<类别目录>\<模板ID>" --force
    ```
 4. 注册更新本地索引 `*_index.json`：
    ```powershell
-   & "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\register_template.py" <模板ID> --kind <brand|style|layout|deck>
+   & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\register_template.py" <模板ID> --kind <brand|style|layout|deck>
    ```
 5. 仅将纯文本源码纳入 Git 并推送到 `custom-templates` 分支（切勿添加 `exports/*.pptx`）：
    ```powershell
@@ -80,8 +80,8 @@
 
 ### 3. 删除某套不再需要的个人模板
 ```powershell
-Remove-Item -Recurse -Force "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\templates\local\<类别目录>\<模板ID>"
-& "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" "D:\Projects\GithubProjects\ppt-master\skills\ppt-master\scripts\register_template.py" --kind <brand|style|layout|deck> --rebuild-all
+Remove-Item -Recurse -Force "<workspace-root>/LuPPTMaster/skills/ppt-master\templates\local\<类别目录>\<模板ID>"
+& "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\register_template.py" --kind <brand|style|layout|deck> --rebuild-all
 git add -u skills/ppt-master/templates/local/
 git commit -m "chore(local-templates): remove <模板ID>"
 git -c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897 push origin custom-templates
@@ -96,5 +96,5 @@ git -c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897 pus
 ```
 若发现 `requirements.txt` 有新增依赖，再用虚拟环境执行一次安装即可：
 ```powershell
-& "D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe" -m pip install -r "D:\Projects\GithubProjects\ppt-master\requirements.txt"
+& "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" -m pip install -r "<workspace-root>/LuPPTMaster\requirements.txt"
 ```

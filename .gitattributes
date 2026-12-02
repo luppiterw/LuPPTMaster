@@ -1,0 +1,5 @@
+# LuPPTMaster personal overlay line-ending rules (leaves upstream-owned paths untouched)
+.gitattributes text eol=lf
+.editorconfig text eol=lf
+.hug/** text eol=lf
+skills/ppt-master/templates/local/** text eol=lf
