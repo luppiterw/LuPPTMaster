@@ -75,7 +75,7 @@
    ```powershell
    git add -f skills/ppt-master/templates/local/<类别目录>/<模板ID>/templates skills/ppt-master/templates/local/<类别目录>/*_index.json
    git commit -m "feat(local-templates): add or update <模板ID>"
-   git -c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897 push origin custom-templates
+   git push origin custom-templates
    ```
 
 ### 3. 删除某套不再需要的个人模板
@@ -84,7 +84,7 @@ Remove-Item -Recurse -Force "<workspace-root>/LuPPTMaster/skills/ppt-master\temp
 & "<workspace-root>/LuPPTMaster/venv/Scripts/python.exe" "<workspace-root>/LuPPTMaster/skills/ppt-master\scripts\register_template.py" --kind <brand|style|layout|deck> --rebuild-all
 git add -u skills/ppt-master/templates/local/
 git commit -m "chore(local-templates): remove <模板ID>"
-git -c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897 push origin custom-templates
+git push origin custom-templates
 ```
 
 ### 4. 同步官方上游最新大版本（零冲突升级）
@@ -92,7 +92,7 @@ git -c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897 pus
 git checkout custom-templates
 git fetch upstream main
 git rebase upstream/main
-git -c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897 push origin custom-templates --force-with-lease
+git push origin custom-templates --force-with-lease
 ```
 若发现 `requirements.txt` 有新增依赖，再用虚拟环境执行一次安装即可：
 ```powershell
