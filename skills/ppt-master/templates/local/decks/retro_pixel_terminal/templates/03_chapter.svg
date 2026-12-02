@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Consolas, Microsoft YaHei, monospace"
+  data-pptx-master="pixel_terminal_master" data-pptx-master-name="Retro CRT Terminal"
+  data-pptx-layout="section_header" data-pptx-layout-name="Pixel Level Loading">
+  <rect id="px-bg" x="0" y="0" width="1280" height="720" fill="#07110C" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="px-grid" d="M 32 48 H 1248 M 32 96 H 1248 M 32 144 H 1248 M 32 192 H 1248 M 32 240 H 1248 M 32 288 H 1248 M 32 336 H 1248 M 32 384 H 1248 M 32 432 H 1248 M 32 480 H 1248 M 32 528 H 1248 M 32 576 H 1248 M 32 624 H 1248 M 32 672 H 1248" fill="none" stroke="#22C55E" stroke-opacity="0.08" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-win" x="28" y="22" width="1224" height="676" fill="none" stroke="#22C55E" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-topbar" x="28" y="22" width="1224" height="34" fill="#0F291E" stroke="#22C55E" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="px-prompt" x="48" y="44" fill="#22C55E" font-size="14" font-weight="700" data-pptx-layer="master" data-pptx-editable="false">root@ai-kernel:~/deck$ ./render --8bit-mode</text>
+  <rect id="px-btn1" x="1164" y="30" width="18" height="18" fill="#F59E0B" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-btn2" x="1190" y="30" width="18" height="18" fill="#06B6D4" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-btn3" x="1216" y="30" width="18" height="18" fill="#EF4444" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-ch-win" x="148" y="168" width="984" height="392" fill="#0B1C14" stroke="#22C55E" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="px-ch-hdr" x="148" y="168" width="984" height="38" fill="#22C55E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="px-ch-htxt" x="172" y="193" fill="#07110C" font-size="15" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">&gt;&gt;&gt; LOADING NEXT MODULE...</text>
+  <rect id="px-ch-nbox" x="196" y="256" width="164" height="164" fill="#07110C" stroke="#F59E0B" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="px-ch-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="196 256 164 164">
+    <text id="px-ch-num-carrier" data-pptx-carrier="true" x="278" y="358" fill="#F59E0B" font-size="56" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="px-ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="400 252 688 124">
+    <text id="px-ch-title-carrier" data-pptx-carrier="true" x="400" y="322" fill="#4ADE80" font-size="44" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="px-ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="400 392 688 104">
+    <text id="px-ch-desc-carrier" data-pptx-carrier="true" x="400" y="434" fill="#A7F3D0" font-size="21">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

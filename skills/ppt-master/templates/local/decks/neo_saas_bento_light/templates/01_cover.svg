@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="neo_saas_master" data-pptx-master-name="Neo SaaS Light"
+  data-pptx-layout="cover" data-pptx-layout-name="SaaS Bento Hero Cover">
+  <defs>
+    <radialGradient id="nsMesh1" cx="0.80" cy="0.20" r="0.52" fx="0.80" fy="0.20">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#E0F2FE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nsMesh2" cx="0.20" cy="0.80" r="0.48" fx="0.20" fy="0.80">
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nsAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <filter id="nsSoft" x="-12%" y="-15%" width="124%" height="136%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect id="ns-bg" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-m1" x="0" y="0" width="1280" height="720" fill="url(#nsMesh1)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-m2" x="0" y="0" width="1280" height="720" fill="url(#nsMesh2)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-topbar" x="0" y="0" width="1280" height="4" fill="url(#nsAccent)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-cv-pill" x="80" y="128" width="196" height="34" rx="17" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="ns-cv-dot" cx="100" cy="145" r="5" fill="#4F46E5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ns-cv-ptxt" x="114" y="150" fill="#4F46E5" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">PRODUCT ROADMAP</text>
+  <rect id="ns-cv-ui" x="768" y="96" width="440" height="528" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#nsSoft)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ns-cv-meta" x="80" y="528" width="632" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#nsSoft)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="ns-cv-title-slot" data-pptx-placeholder="title" data-pptx-bounds="80 188 648 172">
+    <text id="ns-cv-title-carrier" data-pptx-carrier="true" x="80" y="254" fill="#0F172A" font-size="50" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="ns-cv-sub-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="80 376 648 116">
+    <text id="ns-cv-sub-carrier" data-pptx-carrier="true" x="80" y="418" fill="#475569" font-size="23">{{SUBTITLE}}</text>
+  </g>
+  <g id="ns-cv-author-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="108 540 356 48">
+    <text id="ns-cv-author-carrier" data-pptx-carrier="true" x="108" y="572" fill="#0F172A" font-size="19" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="ns-cv-date-slot" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="480 540 208 48">
+    <text id="ns-cv-date-carrier" data-pptx-carrier="true" x="688" y="572" fill="#4F46E5" font-size="17" font-weight="700" text-anchor="end">{{DATE}}</text>
+  </g>
+  <g id="ns-cv-widget-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="796 128 384 464" data-pptx-binding="proxy">
+    <g id="ns-cv-widget-content">
+    <rect x="808" y="140" width="128" height="28" rx="14" fill="#ECFDF5"/>
+    <text x="872" y="159" text-anchor="middle" fill="#059669" font-size="13" font-weight="700">+142% YoY ARR</text>
+    <text x="808" y="206" fill="#64748B" font-size="14" font-weight="700">ACTIVE WORKSPACES</text>
+    <text x="808" y="256" fill="#0F172A" font-size="44" font-weight="700">128,450</text>
+    <path d="M812 412 C880 398 920 356 984 342 S1096 276 1164 252 L1164 436 L812 436 Z" fill="#4F46E5" fill-opacity="0.10"/>
+    <path d="M812 412 C880 398 920 356 984 342 S1096 276 1164 252" fill="none" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="1164" cy="252" r="6" fill="#0EA5E9"/>
+    <rect x="808" y="464" width="174" height="104" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="828" y="498" fill="#64748B" font-size="13">NPS 净推荐值</text>
+    <text x="828" y="542" fill="#4F46E5" font-size="30" font-weight="700">74.2</text>
+    <rect x="998" y="464" width="174" height="104" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1018" y="498" fill="#64748B" font-size="13">付费留存率</text>
+    <text x="1018" y="542" fill="#0EA5E9" font-size="30" font-weight="700">98.4%</text>
+    </g>
+  </g>
+</svg>

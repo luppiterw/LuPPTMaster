@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="STKaiti, KaiTi, SimSun, Georgia, serif"
+  data-pptx-master="oriental_ink_master" data-pptx-master-name="Oriental Xuan Paper"
+  data-pptx-layout="section_header" data-pptx-layout-name="Oriental Seal Section">
+  <defs>
+    <linearGradient id="oiCeladon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C6E6A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oiMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B8A85" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="oiMtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3F3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect id="oi-paper" x="0" y="0" width="1280" height="720" fill="#F7F3E8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-skywash" x="0" y="0" width="1280" height="240" fill="url(#oiCeladon)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-out" x="36" y="30" width="1208" height="660" fill="none" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-in" x="44" y="38" width="1192" height="644" fill="none" stroke="#8C7B65" stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-corners" d="M36 62 H62 V30 M1218 30 V62 H1244 M36 658 H62 V690 M1218 690 V658 H1244" fill="none" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-ch-mtn" d="M44 682 C260 540 480 620 740 500 C940 408 1100 520 1236 448 L1236 682 Z" fill="url(#oiMtnFar)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="oi-ch-halo" cx="640" cy="212" r="56" fill="#2C6E6A" fill-opacity="0.14" stroke="#2C6E6A" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-ch-seal" x="614" y="186" width="52" height="52" rx="6" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="oi-ch-rule" x1="420" y1="404" x2="860" y2="404" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="oi-ch-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="600 186 80 56">
+    <text id="oi-ch-num-carrier" data-pptx-carrier="true" x="640" y="223" fill="#F7F3E8" font-size="26" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="oi-ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="220 276 840 112">
+    <text id="oi-ch-title-carrier" data-pptx-carrier="true" x="640" y="348" fill="#1C2826" font-size="46" font-weight="700" text-anchor="middle">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="oi-ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="260 428 760 88">
+    <text id="oi-ch-desc-carrier" data-pptx-carrier="true" x="640" y="468" fill="#4A5D5A" font-size="22" text-anchor="middle">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

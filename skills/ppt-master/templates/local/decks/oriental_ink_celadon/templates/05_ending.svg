@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="STKaiti, KaiTi, SimSun, Georgia, serif"
+  data-pptx-master="oriental_ink_master" data-pptx-master-name="Oriental Xuan Paper"
+  data-pptx-layout="closing" data-pptx-layout-name="Oriental Cinnabar Seal Closing">
+  <defs>
+    <linearGradient id="oiCeladon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C6E6A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oiMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B8A85" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="oiMtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3F3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect id="oi-paper" x="0" y="0" width="1280" height="720" fill="#F7F3E8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-skywash" x="0" y="0" width="1280" height="240" fill="url(#oiCeladon)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-out" x="36" y="30" width="1208" height="660" fill="none" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-in" x="44" y="38" width="1192" height="644" fill="none" stroke="#8C7B65" stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-corners" d="M36 62 H62 V30 M1218 30 V62 H1244 M36 658 H62 V690 M1218 690 V658 H1244" fill="none" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-end-mtn1" d="M44 682 C260 520 520 610 780 480 C980 380 1120 500 1236 430 L1236 682 Z" fill="url(#oiMtnFar)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-end-seal" x="614" y="152" width="52" height="52" rx="6" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="oi-end-stxt" x="640" y="186" text-anchor="middle" fill="#F7F3E8" font-size="22" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">敬呈</text>
+  <g id="oi-end-title-slot" data-pptx-placeholder="title" data-pptx-bounds="220 232 840 112">
+    <text id="oi-end-title-carrier" data-pptx-carrier="true" x="640" y="306" fill="#1C2826" font-size="50" font-weight="700" text-anchor="middle">{{THANK_YOU}}</text>
+  </g>
+  <g id="oi-end-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="260 360 760 64">
+    <text id="oi-end-msg-carrier" data-pptx-carrier="true" x="640" y="400" fill="#2C6E6A" font-size="24" text-anchor="middle">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="oi-end-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="260 448 760 64">
+    <text id="oi-end-contact-carrier" data-pptx-carrier="true" x="640" y="488" fill="#4A5D5A" font-size="19" text-anchor="middle">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

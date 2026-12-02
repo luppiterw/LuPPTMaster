@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="aurora_content_master" data-pptx-master-name="Aurora Content"
+  data-pptx-layout="agenda" data-pptx-layout-name="Glass Bento Agenda">
+  <defs>
+    <radialGradient id="agContentGlow" cx="0.78" cy="0.20" r="0.55" fx="0.78" fy="0.20">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090D1E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agBeamC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="agGlassC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="agGlassHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect id="ag-cnt-bg" x="0" y="0" width="1280" height="720" fill="#090D1E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-glow" x="0" y="0" width="1280" height="720" fill="url(#agContentGlow)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-beam" x="0" y="0" width="1280" height="3" fill="url(#agBeamC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-pill" x="60" y="44" width="6" height="44" rx="3" fill="url(#agBeamC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="ag-cnt-hrule" x1="60" y1="106" x2="1220" y2="106" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="ag-cnt-frule" x1="60" y1="674" x2="1220" y2="674" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="toc-c1" x="60" y="136" width="368" height="244" rx="20" fill="url(#agGlassC)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-c2" x="448" y="136" width="368" height="244" rx="20" fill="url(#agGlassC)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-c3" x="60" y="400" width="368" height="244" rx="20" fill="url(#agGlassC)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-c4" x="448" y="400" width="368" height="244" rx="20" fill="url(#agGlassC)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-p1" x="88" y="164" width="56" height="28" rx="14" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-n1" x="116" y="183" text-anchor="middle" fill="#22D3EE" font-size="14" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <rect id="toc-p2" x="476" y="164" width="56" height="28" rx="14" fill="#818CF8" fill-opacity="0.2" stroke="#818CF8" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-n2" x="504" y="183" text-anchor="middle" fill="#818CF8" font-size="14" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <rect id="toc-p3" x="88" y="428" width="56" height="28" rx="14" fill="#F472B6" fill-opacity="0.2" stroke="#F472B6" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-n3" x="116" y="447" text-anchor="middle" fill="#F472B6" font-size="14" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <rect id="toc-p4" x="476" y="428" width="56" height="28" rx="14" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-n4" x="504" y="447" text-anchor="middle" fill="#38BDF8" font-size="14" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <rect id="toc-side" x="836" y="136" width="384" height="508" rx="22" fill="url(#agGlassHighlight)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="toc-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 38 960 56">
+    <text id="toc-title-carrier" data-pptx-carrier="true" x="84" y="76" fill="#F8FAFC" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="toc-i1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="88 212 312 140">
+    <text id="toc-i1-carrier" data-pptx-carrier="true" x="88" y="246" fill="#F8FAFC" font-size="22" font-weight="700">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="toc-i2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="476 212 312 140">
+    <text id="toc-i2-carrier" data-pptx-carrier="true" x="476" y="246" fill="#F8FAFC" font-size="22" font-weight="700">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="toc-i3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="88 476 312 140">
+    <text id="toc-i3-carrier" data-pptx-carrier="true" x="88" y="510" fill="#F8FAFC" font-size="22" font-weight="700">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="toc-i4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="476 476 312 140">
+    <text id="toc-i4-carrier" data-pptx-carrier="true" x="476" y="510" fill="#F8FAFC" font-size="22" font-weight="700">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+  <g id="toc-summary-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="864 168 328 444" data-pptx-binding="proxy">
+    <g id="toc-summary-content">
+    <text x="872" y="200" fill="#22D3EE" font-size="13" font-weight="700" letter-spacing="1">EXECUTIVE FOCUS</text>
+    <text x="872" y="240" fill="#F8FAFC" font-size="22" font-weight="700">端到端演进脉络</text>
+    <rect x="872" y="272" width="312" height="76" rx="12" fill="#090D1E" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="892" y="302" fill="#818CF8" font-size="14" font-weight="700">架构突破</text>
+    <text x="892" y="330" fill="#CBD5E1" font-size="14">零拷贝推理管线与统一调度</text>
+    <rect x="872" y="368" width="312" height="76" rx="12" fill="#090D1E" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="892" y="398" fill="#22D3EE" font-size="14" font-weight="700">实测收益</text>
+    <text x="892" y="426" fill="#CBD5E1" font-size="14">吞吐提升 4.8 倍 · 成本下降 62%</text>
+    <rect x="872" y="464" width="312" height="76" rx="12" fill="#090D1E" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="892" y="494" fill="#F472B6" font-size="14" font-weight="700">生态落地</text>
+    <text x="892" y="522" fill="#CBD5E1" font-size="14">SDK 开箱即用与平滑迁移路径</text>
+    </g>
+  </g>
+  <g id="toc-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="6" data-pptx-bounds="1120 680 100 32">
+    <text id="toc-pnum-carrier" data-pptx-carrier="true" x="1220" y="700" fill="#64748B" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

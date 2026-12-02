@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Calibri, Arial, sans-serif"
+  data-pptx-master="emerald_hero_master" data-pptx-master-name="Emerald Hero"
+  data-pptx-layout="section_header" data-pptx-layout-name="Emerald Crest Divider">
+  <defs>
+    <linearGradient id="emBgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05261F"/>
+      <stop offset="55%" stop-color="#0A3D32"/>
+      <stop offset="100%" stop-color="#041E18"/>
+    </linearGradient>
+    <linearGradient id="emGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EED99B"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9E7B1B"/>
+    </linearGradient>
+    <linearGradient id="emGoldDiag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3E5AB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect id="em-hero-bg" x="0" y="0" width="1280" height="720" fill="#062C24" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-wash" x="0" y="0" width="1280" height="720" fill="url(#emBgGrad)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-outer" x="36" y="32" width="1208" height="656" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-inner" x="44" y="40" width="1192" height="640" fill="none" stroke="#D4AF37" stroke-opacity="0.18" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-goldbar" x="36" y="32" width="1208" height="4" fill="url(#emGold)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <polygon id="em-ch-diamond" points="204,252 292,340 204,428 116,340" fill="#0A3D32" stroke="url(#emGold)" stroke-width="2.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ch-rule" x="340" y="376" width="120" height="4" fill="url(#emGold)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="em-ch-ext" x1="476" y1="378" x2="1160" y2="378" stroke="#D4AF37" stroke-opacity="0.30" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="em-ch-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="140 286 128 108">
+    <text id="em-ch-num-carrier" data-pptx-carrier="true" x="204" y="356" fill="#EED99B" font-size="44" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="em-ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="340 224 820 132">
+    <text id="em-ch-title-carrier" data-pptx-carrier="true" x="340" y="296" fill="#F9FAF8" font-size="46" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="em-ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="340 404 820 104">
+    <text id="em-ch-desc-carrier" data-pptx-carrier="true" x="340" y="444" fill="#C8D9D2" font-size="22">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

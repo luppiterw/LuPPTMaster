@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="neobrutal_master" data-pptx-master-name="NeoBrutal Studio"
+  data-pptx-layout="closing" data-pptx-layout-name="NeoBrutal Sticker Sign-off">
+  <rect id="nb-bg" x="0" y="0" width="1280" height="720" fill="#FFFDF5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="nb-topstrip" x="0" y="0" width="1280" height="12" fill="#111111" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot1" cx="44" cy="44" r="8" fill="#FB7185" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot2" cx="68" cy="44" r="8" fill="#FACC15" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot3" cx="92" cy="44" r="8" fill="#34D399" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="nb-end-main-sh" x="178" y="146" width="936" height="440" rx="24" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-end-main" x="168" y="136" width="936" height="440" rx="24" fill="#67E8F9" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-end-pill-sh" x="286" y="454" width="712" height="76" rx="16" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-end-pill" x="280" y="448" width="712" height="76" rx="16" fill="#FACC15" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="nb-end-title-slot" data-pptx-placeholder="title" data-pptx-bounds="220 204 832 120">
+    <text id="nb-end-title-carrier" data-pptx-carrier="true" x="636" y="286" fill="#111111" font-size="54" font-weight="700" text-anchor="middle">{{THANK_YOU}}</text>
+  </g>
+  <g id="nb-end-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="240 340 792 72">
+    <text id="nb-end-msg-carrier" data-pptx-carrier="true" x="636" y="386" fill="#111111" font-size="24" font-weight="700" text-anchor="middle">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="nb-end-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="304 462 664 48">
+    <text id="nb-end-contact-carrier" data-pptx-carrier="true" x="636" y="494" fill="#111111" font-size="20" font-weight="700" text-anchor="middle">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

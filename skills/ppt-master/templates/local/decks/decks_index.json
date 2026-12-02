@@ -1,14 +1,62 @@
 {
-  "ivory_exec_brief": {
-    "summary": "暖白纸感高管战略与经营简报模板，采用深黛蓝与赤陶红经典咨询配色，适用于立项审批、季度复盘、商业分析与管理层汇报。",
+  "aurora_glass_keynote": {
+    "summary": "极光流光毛玻璃发布会模板——双径向极光光晕、对角半透明拟态玻璃卡片与三色激光束，适用于旗舰 AI 发布、产品路演与创新大会。",
     "canvas_format": "ppt169",
-    "page_count": 5,
-    "primary_color": "#183642"
+    "page_count": 6,
+    "primary_color": "#6366F1"
   },
-  "obsidian_tech_launch": {
-    "summary": "曜石深色科技发布与架构评审整套模板，采用深海黑曜石基底与青色激光脉冲视觉，适用于 AI 产品发布、系统架构评审与开源项目路演。",
+  "cyber_blueprint_hud": {
+    "summary": "精密工程蓝图 HUD 模板——深海 CAD 64px 坐标网格、四角准星框、45° 切角装甲多边形舱体与电光青/战术黄遥测面板，适用于底层系统架构、芯片与自动驾驶汇报。",
     "canvas_format": "ppt169",
-    "page_count": 5,
-    "primary_color": "#38BDF8"
+    "page_count": 6,
+    "primary_color": "#00E5FF"
+  },
+  "emerald_champagne_bp": {
+    "summary": "翠微流金高端投研与商业计划书模板——深祖母绿缎面渐变配香槟金双线菱章，正文采用雪花白微投影卡片，适用于融资 BP、政企方案与年度经营总结。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#062C24"
+  },
+  "goodnotes_washi_journal": {
+    "summary": "手账胶带水彩知识卡模板——点阵方格手账本、右侧四色分隔书签、倾斜和纸胶带贴条与马卡龙荧光便签，极适合小红书/B站知识拆解、读书笔记与实战教程。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#F59E0B"
+  },
+  "neo_saas_bento_light": {
+    "summary": "清透云端极简 SaaS 模板——纯白微雾底叠加粉蓝紫柔和弥散光晕、悬浮微投影大圆角 Bento 卡片与靛蓝渐变胶囊，适用于现代 SaaS 产品演示、OKR 周会与清亮技术汇报。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#4F46E5"
+  },
+  "neobrutal_pop_studio": {
+    "summary": "新粗野主义波普贴纸模板——奶油白底、3px 纯黑粗框、硬边错位实心投影配酸性黄/电光紫/薄荷绿高饱和色块，极适合独立开发者、黑客松 Demo 与创意产品秀。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#FACC15"
+  },
+  "oriental_ink_celadon": {
+    "summary": "新中式水墨丹青雅集模板——宣纸米白肌理、远近水墨远山曲线、天青汝窑色配朱砂篆刻方印与回纹折角画框，适用于文化人文、国潮品牌与哲学方法论演讲。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#2C6E6A"
+  },
+  "retro_pixel_terminal": {
+    "summary": "复古极客像素终端模板——CRT 磷光暗绿窗口、8-Bit 像素机器人监控台、Git Diff 红绿双栏与等宽命令行进度条，极适合 AI Coding、安全极客与黑客松分享。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#22C55E"
+  },
+  "sketchnote_doodle_board": {
+    "summary": "手绘视觉笔记涂鸦白板模板——米白画纸、有机微抖动圆头手绘黑框、淡紫/天蓝水彩荧光涂抹、斜线排线与手绘灯泡核心结论条，极适合 AI 原理科普、架构图解与技术内享。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#8B5CF6"
+  },
+  "swiss_editorial_crimson": {
+    "summary": "瑞士国际主义红黑画报模板——经典包豪斯几何色块、直角建筑网格与高张力朱红黑纸白对比，适用于品牌提案、战略路演与先锋设计分享。",
+    "canvas_format": "ppt169",
+    "page_count": 6,
+    "primary_color": "#E11D48"
   }
 }

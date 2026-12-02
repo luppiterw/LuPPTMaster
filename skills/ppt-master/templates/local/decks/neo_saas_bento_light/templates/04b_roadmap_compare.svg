@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="neo_saas_master" data-pptx-master-name="Neo SaaS Light"
+  data-pptx-layout="roadmap_compare" data-pptx-layout-name="SaaS Dual Bento Comparison">
+  <defs>
+    <radialGradient id="nsMesh1" cx="0.80" cy="0.20" r="0.52" fx="0.80" fy="0.20">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#E0F2FE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nsMesh2" cx="0.20" cy="0.80" r="0.48" fx="0.20" fy="0.80">
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nsAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <filter id="nsSoft" x="-12%" y="-15%" width="124%" height="136%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect id="ns-bg" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-m1" x="0" y="0" width="1280" height="720" fill="url(#nsMesh1)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-m2" x="0" y="0" width="1280" height="720" fill="url(#nsMesh2)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-topbar" x="0" y="0" width="1280" height="4" fill="url(#nsAccent)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-rc-l" x="64" y="132" width="560" height="508" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#nsSoft)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ns-rc-r" x="656" y="132" width="560" height="508" rx="22" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.8" filter="url(#nsSoft)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ns-rc-rtop" x="656" y="132" width="560" height="8" rx="4" fill="url(#nsAccent)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="ns-rc-title-slot" data-pptx-placeholder="title" data-pptx-bounds="64 42 980 56">
+    <text id="ns-rc-title-carrier" data-pptx-carrier="true" x="64" y="82" fill="#0F172A" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="ns-rc-lt-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="96 164 496 44">
+    <text id="ns-rc-lt-carrier" data-pptx-carrier="true" x="96" y="196" fill="#475569" font-size="22" font-weight="700">{{LEFT_TITLE}}</text>
+  </g>
+  <g id="ns-rc-lc-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="96 228 496 380">
+    <text id="ns-rc-lc-carrier" data-pptx-carrier="true" x="96" y="264" fill="#64748B" font-size="19">{{LEFT_CONTENT}}</text>
+  </g>
+  <g id="ns-rc-rt-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="688 164 496 44">
+    <text id="ns-rc-rt-carrier" data-pptx-carrier="true" x="688" y="196" fill="#4F46E5" font-size="22" font-weight="700">{{RIGHT_TITLE}}</text>
+  </g>
+  <g id="ns-rc-rc-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="688 228 496 380">
+    <text id="ns-rc-rc-carrier" data-pptx-carrier="true" x="688" y="264" fill="#0F172A" font-size="19">{{RIGHT_CONTENT}}</text>
+  </g>
+  <g id="ns-rc-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1116 660 100 32">
+    <text id="ns-rc-pnum-carrier" data-pptx-carrier="true" x="1216" y="682" fill="#64748B" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

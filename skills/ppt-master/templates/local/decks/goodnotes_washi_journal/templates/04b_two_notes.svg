@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Calibri, STKaiti, KaiTi, sans-serif"
+  data-pptx-master="goodnotes_master" data-pptx-master-name="GoodNotes Page"
+  data-pptx-layout="two_notes" data-pptx-layout-name="Journal Dual Sticky Comparison">
+  <rect id="gn-desk-bg" x="0" y="0" width="1280" height="720" fill="#EFEAE1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab1" x="1208" y="96" width="44" height="92" rx="8" fill="#FCA5A5" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab2" x="1208" y="204" width="44" height="92" rx="8" fill="#FDE047" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab3" x="1208" y="312" width="44" height="92" rx="8" fill="#86EFAC" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab4" x="1208" y="420" width="44" height="92" rx="8" fill="#93C5FD" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-page" x="40" y="28" width="1180" height="664" rx="18" fill="#FFFDF9" stroke="#D6D3D1" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="gn-grid" d="M 80 44 V 676 M 160 44 V 676 M 240 44 V 676 M 320 44 V 676 M 400 44 V 676 M 480 44 V 676 M 560 44 V 676 M 640 44 V 676 M 720 44 V 676 M 800 44 V 676 M 880 44 V 676 M 960 44 V 676 M 1040 44 V 676 M 1120 44 V 676 M 1200 44 V 676 M 56 84 H 1200 M 56 164 H 1200 M 56 244 H 1200 M 56 324 H 1200 M 56 404 H 1200 M 56 484 H 1200 M 56 564 H 1200 M 56 644 H 1200" fill="none" stroke="#E7E5E4" stroke-width="1" stroke-dasharray="2,6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tn-l" x="84" y="140" width="520" height="488" rx="20" fill="#FEFCE8" stroke="#44403C" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-tn-ltp" x="272" y="122" width="144" height="32" fill="#FCA5A5" fill-opacity="0.85" transform="rotate(-2 344 138)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-tn-r" x="648" y="140" width="520" height="488" rx="20" fill="#E0F2FE" stroke="#44403C" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-tn-rtp" x="836" y="122" width="144" height="32" fill="#86EFAC" fill-opacity="0.85" transform="rotate(2 908 138)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="gn-tn-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 42 980 56">
+    <text id="gn-tn-title-carrier" data-pptx-carrier="true" x="84" y="84" fill="#292524" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="gn-tn-lt-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="116 176 456 48">
+    <text id="gn-tn-lt-carrier" data-pptx-carrier="true" x="116" y="210" fill="#B45309" font-size="22" font-weight="700">{{LEFT_TITLE}}</text>
+  </g>
+  <g id="gn-tn-lc-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="116 240 456 356">
+    <text id="gn-tn-lc-carrier" data-pptx-carrier="true" x="116" y="276" fill="#44403C" font-size="19">{{LEFT_CONTENT}}</text>
+  </g>
+  <g id="gn-tn-rt-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="680 176 456 48">
+    <text id="gn-tn-rt-carrier" data-pptx-carrier="true" x="680" y="210" fill="#0369A1" font-size="22" font-weight="700">{{RIGHT_TITLE}}</text>
+  </g>
+  <g id="gn-tn-rc-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="680 240 456 356">
+    <text id="gn-tn-rc-carrier" data-pptx-carrier="true" x="680" y="276" fill="#292524" font-size="19">{{RIGHT_CONTENT}}</text>
+  </g>
+  <g id="gn-tn-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1080 646 100 32">
+    <text id="gn-tn-pnum-carrier" data-pptx-carrier="true" x="1180" y="668" fill="#78716C" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

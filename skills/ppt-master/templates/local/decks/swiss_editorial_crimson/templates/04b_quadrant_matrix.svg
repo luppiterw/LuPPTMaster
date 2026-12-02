@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Arial, sans-serif"
+  data-pptx-master="swiss_paper_master" data-pptx-master-name="Swiss Paper"
+  data-pptx-layout="quadrant_matrix" data-pptx-layout-name="Swiss Four-Pillar Grid">
+  <rect id="sw-paper-bg" x="0" y="0" width="1280" height="720" fill="#F6F5F0" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="sw-top-red" x="0" y="0" width="1280" height="8" fill="#E11D48" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-grid-top" x1="56" y1="96" x2="1224" y2="96" stroke="#111111" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-grid-bot" x1="56" y1="668" x2="1224" y2="668" stroke="#111111" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="sw-corner-sq" x="56" y="42" width="16" height="16" fill="#E11D48" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="sw-qm-frame" x="56" y="124" width="1168" height="520" fill="#FFFFFF" stroke="#111111" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="sw-qm-v" x1="640" y1="124" x2="640" y2="644" stroke="#111111" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="sw-qm-h" x1="56" y1="384" x2="1224" y2="384" stroke="#111111" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="sw-qm-b1" x="56" y="124" width="56" height="40" fill="#E11D48" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="sw-qm-t1" x="84" y="150" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <rect id="sw-qm-b2" x="640" y="124" width="56" height="40" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="sw-qm-t2" x="668" y="150" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <rect id="sw-qm-b3" x="56" y="384" width="56" height="40" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="sw-qm-t3" x="84" y="410" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <rect id="sw-qm-b4" x="640" y="384" width="56" height="40" fill="#E11D48" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="sw-qm-t4" x="668" y="410" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <g id="sw-qm-title-slot" data-pptx-placeholder="title" data-pptx-bounds="88 30 1100 54">
+    <text id="sw-qm-title-carrier" data-pptx-carrier="true" x="88" y="68" fill="#111111" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="sw-qm-q1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="92 184 516 172">
+    <text id="sw-qm-q1-carrier" data-pptx-carrier="true" x="92" y="224" fill="#111111" font-size="22" font-weight="700">{{KPI_1}}</text>
+  </g>
+  <g id="sw-qm-q2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="676 184 516 172">
+    <text id="sw-qm-q2-carrier" data-pptx-carrier="true" x="676" y="224" fill="#111111" font-size="22" font-weight="700">{{KPI_2}}</text>
+  </g>
+  <g id="sw-qm-q3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="92 444 516 172">
+    <text id="sw-qm-q3-carrier" data-pptx-carrier="true" x="92" y="484" fill="#111111" font-size="22" font-weight="700">{{KPI_3}}</text>
+  </g>
+  <g id="sw-qm-q4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="676 444 516 172">
+    <text id="sw-qm-q4-carrier" data-pptx-carrier="true" x="676" y="484" fill="#E11D48" font-size="22" font-weight="700">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="sw-qm-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1120 676 104 34">
+    <text id="sw-qm-pnum-carrier" data-pptx-carrier="true" x="1224" y="698" fill="#111111" font-size="14" font-weight="700" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

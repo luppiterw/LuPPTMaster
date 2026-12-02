@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="aurora_content_master" data-pptx-master-name="Aurora Content"
+  data-pptx-layout="feature_split" data-pptx-layout-name="Aurora Dual Comparison">
+  <defs>
+    <radialGradient id="agContentGlow" cx="0.78" cy="0.20" r="0.55" fx="0.78" fy="0.20">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090D1E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agBeamC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="agGlassC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="agGlassHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect id="ag-cnt-bg" x="0" y="0" width="1280" height="720" fill="#090D1E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-glow" x="0" y="0" width="1280" height="720" fill="url(#agContentGlow)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-beam" x="0" y="0" width="1280" height="3" fill="url(#agBeamC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-pill" x="60" y="44" width="6" height="44" rx="3" fill="url(#agBeamC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="ag-cnt-hrule" x1="60" y1="106" x2="1220" y2="106" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="ag-cnt-frule" x1="60" y1="674" x2="1220" y2="674" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="fs-banner" x="60" y="124" width="1160" height="58" rx="14" fill="url(#agGlassC)" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="fs-dot" cx="88" cy="153" r="5" fill="#22D3EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="fs-left" x="60" y="202" width="564" height="452" rx="20" fill="url(#agGlassC)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="fs-right" x="656" y="202" width="564" height="452" rx="20" fill="url(#agGlassHighlight)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="fs-rbadge" x="1076" y="222" width="120" height="28" rx="14" fill="#22D3EE" fill-opacity="0.22" stroke="#22D3EE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="fs-rbadge-txt" x="1136" y="241" text-anchor="middle" fill="#22D3EE" font-size="12" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">RECOMMENDED</text>
+  <g id="fs-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 38 1100 56">
+    <text id="fs-title-carrier" data-pptx-carrier="true" x="84" y="76" fill="#F8FAFC" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="fs-key-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="108 132 1088 42">
+    <text id="fs-key-carrier" data-pptx-carrier="true" x="108" y="160" fill="#E2E8F0" font-size="18">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="fs-lt-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="92 224 480 44">
+    <text id="fs-lt-carrier" data-pptx-carrier="true" x="92" y="254" fill="#94A3B8" font-size="22" font-weight="700">{{LEFT_TITLE}}</text>
+  </g>
+  <g id="fs-lc-slot" data-pptx-placeholder="object" data-pptx-idx="3" data-pptx-bounds="92 284 500 340" data-pptx-binding="proxy">
+    <g id="fs-lc-content">
+    <rect x="92" y="294" width="500" height="88" rx="12" fill="#090D1E" fill-opacity="0.55" stroke="#334155"/>
+    <text x="116" y="328" fill="#CBD5E1" font-size="16" font-weight="700">串行单点调度架构</text>
+    <text x="116" y="358" fill="#64748B" font-size="14">多轮上下文重复序列化，GPU 空闲等待率高</text>
+    <rect x="92" y="402" width="500" height="88" rx="12" fill="#090D1E" fill-opacity="0.55" stroke="#334155"/>
+    <text x="116" y="436" fill="#CBD5E1" font-size="16" font-weight="700">静态手工规则校验</text>
+    <text x="116" y="466" fill="#64748B" font-size="14">缺乏端到端结构门禁，长尾格式漂移频发</text>
+    <rect x="92" y="510" width="500" height="88" rx="12" fill="#090D1E" fill-opacity="0.55" stroke="#334155"/>
+    <text x="116" y="544" fill="#CBD5E1" font-size="16" font-weight="700">平均响应 92 ms</text>
+    <rect x="116" y="562" width="380" height="8" rx="4" fill="#334155"/>
+    </g>
+  </g>
+  <g id="fs-rt-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="688 224 376 44">
+    <text id="fs-rt-carrier" data-pptx-carrier="true" x="688" y="254" fill="#22D3EE" font-size="22" font-weight="700">{{RIGHT_TITLE}}</text>
+  </g>
+  <g id="fs-rc-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="688 284 500 340" data-pptx-binding="proxy">
+    <g id="fs-rc-content">
+    <rect x="688" y="294" width="500" height="88" rx="12" fill="#090D1E" fill-opacity="0.65" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="712" y="328" fill="#F8FAFC" font-size="16" font-weight="700">异步图编排 + 零拷贝共享内存</text>
+    <text x="712" y="358" fill="#94A3B8" font-size="14">计算与工具 I/O 完全流水线重叠，满载吞吐 4.8x</text>
+    <rect x="688" y="402" width="500" height="88" rx="12" fill="#090D1E" fill-opacity="0.65" stroke="#818CF8" stroke-opacity="0.35"/>
+    <text x="712" y="436" fill="#F8FAFC" font-size="16" font-weight="700">确定性双向契约门禁</text>
+    <text x="712" y="466" fill="#94A3B8" font-size="14">编译期自动拦截越界属性，线上交付一次通过率 99.9%</text>
+    <rect x="688" y="510" width="500" height="88" rx="12" fill="#090D1E" fill-opacity="0.65" stroke="#F472B6" stroke-opacity="0.35"/>
+    <text x="712" y="544" fill="#22D3EE" font-size="16" font-weight="700">平均响应 18.4 ms (-80%)</text>
+    <rect x="712" y="562" width="110" height="8" rx="4" fill="#22D3EE"/>
+    </g>
+  </g>
+  <g id="fs-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="6" data-pptx-bounds="1120 680 100 32">
+    <text id="fs-pnum-carrier" data-pptx-carrier="true" x="1220" y="700" fill="#64748B" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

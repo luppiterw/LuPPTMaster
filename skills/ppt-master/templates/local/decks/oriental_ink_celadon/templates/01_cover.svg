@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="STKaiti, KaiTi, SimSun, Georgia, serif"
+  data-pptx-master="oriental_ink_master" data-pptx-master-name="Oriental Xuan Paper"
+  data-pptx-layout="cover" data-pptx-layout-name="Celadon Ink Landscape Cover">
+  <defs>
+    <linearGradient id="oiCeladon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C6E6A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oiMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B8A85" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="oiMtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3F3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect id="oi-paper" x="0" y="0" width="1280" height="720" fill="#F7F3E8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-skywash" x="0" y="0" width="1280" height="240" fill="url(#oiCeladon)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-out" x="36" y="30" width="1208" height="660" fill="none" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-in" x="44" y="38" width="1192" height="644" fill="none" stroke="#8C7B65" stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-corners" d="M36 62 H62 V30 M1218 30 V62 H1244 M36 658 H62 V690 M1218 690 V658 H1244" fill="none" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="oi-cv-sun" cx="1016" cy="212" r="54" fill="#B91C1C" fill-opacity="0.18" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="oi-cv-mtn1" d="M520 682 C660 480 780 540 920 410 C1040 300 1140 430 1236 360 L1236 682 Z" fill="url(#oiMtnFar)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="oi-cv-mtn2" d="M680 682 C810 530 940 580 1076 458 C1150 392 1200 450 1236 420 L1236 682 Z" fill="url(#oiMtnNear)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-cv-seal" x="96" y="132" width="44" height="44" rx="4" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-cv-sealin" x="100" y="136" width="36" height="36" fill="none" stroke="#F7F3E8" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="oi-cv-sealtxt" x="118" y="161" text-anchor="middle" fill="#F7F3E8" font-size="18" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">雅集</text>
+  <line id="oi-cv-vrule" x1="820" y1="112" x2="820" y2="560" stroke="#8C7B65" stroke-opacity="0.4" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="oi-cv-title-slot" data-pptx-placeholder="title" data-pptx-bounds="96 204 692 168">
+    <text id="oi-cv-title-carrier" data-pptx-carrier="true" x="96" y="272" fill="#1C2826" font-size="52" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="oi-cv-sub-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="96 388 692 112">
+    <text id="oi-cv-sub-carrier" data-pptx-carrier="true" x="96" y="430" fill="#4A5D5A" font-size="24">{{SUBTITLE}}</text>
+  </g>
+  <g id="oi-cv-author-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="96 540 420 48">
+    <text id="oi-cv-author-carrier" data-pptx-carrier="true" x="96" y="572" fill="#1C2826" font-size="20" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="oi-cv-date-slot" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="536 540 252 48">
+    <text id="oi-cv-date-carrier" data-pptx-carrier="true" x="788" y="572" fill="#B91C1C" font-size="18" text-anchor="end">{{DATE}}</text>
+  </g>
+</svg>

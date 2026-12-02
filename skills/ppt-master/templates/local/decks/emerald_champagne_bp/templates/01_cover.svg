@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Calibri, Arial, sans-serif"
+  data-pptx-master="emerald_hero_master" data-pptx-master-name="Emerald Hero"
+  data-pptx-layout="cover" data-pptx-layout-name="Emerald Champagne Cover">
+  <defs>
+    <linearGradient id="emBgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05261F"/>
+      <stop offset="55%" stop-color="#0A3D32"/>
+      <stop offset="100%" stop-color="#041E18"/>
+    </linearGradient>
+    <linearGradient id="emGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EED99B"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9E7B1B"/>
+    </linearGradient>
+    <linearGradient id="emGoldDiag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3E5AB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect id="em-hero-bg" x="0" y="0" width="1280" height="720" fill="#062C24" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-wash" x="0" y="0" width="1280" height="720" fill="url(#emBgGrad)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-outer" x="36" y="32" width="1208" height="656" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-inner" x="44" y="40" width="1192" height="640" fill="none" stroke="#D4AF37" stroke-opacity="0.18" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-hero-goldbar" x="36" y="32" width="1208" height="4" fill="url(#emGold)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <polygon id="em-cv-facet1" points="860,40 1236,40 1236,680 740,680" fill="url(#emGoldDiag)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="em-cv-crest-out" points="1036,164 1156,284 1036,404 916,284" fill="none" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="em-cv-crest-mid" points="1036,204 1116,284 1036,364 956,284" fill="#0A3D32" stroke="#EED99B" stroke-opacity="0.85" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="em-cv-crest-in" points="1036,248 1072,284 1036,320 1000,284" fill="url(#emGold)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-cv-goldline" x="96" y="164" width="88" height="4" fill="url(#emGold)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="em-cv-sep" x1="96" y1="516" x2="780" y2="516" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="em-cv-title-slot" data-pptx-placeholder="title" data-pptx-bounds="96 196 684 172">
+    <text id="em-cv-title-carrier" data-pptx-carrier="true" x="96" y="260" fill="#F9FAF8" font-size="50" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="em-cv-sub-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="96 384 684 108">
+    <text id="em-cv-sub-carrier" data-pptx-carrier="true" x="96" y="424" fill="#C8D9D2" font-size="24">{{SUBTITLE}}</text>
+  </g>
+  <g id="em-cv-author-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="96 540 420 48">
+    <text id="em-cv-author-carrier" data-pptx-carrier="true" x="96" y="572" fill="#EED99B" font-size="20" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="em-cv-date-slot" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="536 540 244 48">
+    <text id="em-cv-date-carrier" data-pptx-carrier="true" x="780" y="572" fill="#C8D9D2" font-size="18" text-anchor="end">{{DATE}}</text>
+  </g>
+  <g id="em-cv-highlights-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="876 444 320 180" data-pptx-binding="proxy">
+    <g id="em-cv-highlights-content">
+    <rect x="884" y="456" width="304" height="156" rx="10" fill="#041E18" fill-opacity="0.72" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <text x="908" y="490" fill="#EED99B" font-size="12" font-weight="700" letter-spacing="1.5">EXECUTIVE HIGHLIGHTS</text>
+    <text x="908" y="528" fill="#F9FAF8" font-size="24" font-weight="700">¥ 12.8 亿 ARR 规模</text>
+    <text x="908" y="562" fill="#C8D9D2" font-size="14">连续 8 季度净留存率 NRR &gt; 128%</text>
+    <text x="908" y="590" fill="#D4AF37" font-size="13" font-weight="700">Series C Strategic Briefing</text>
+    </g>
+  </g>
+</svg>

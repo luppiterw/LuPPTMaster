@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="STKaiti, KaiTi, SimSun, Georgia, serif"
+  data-pptx-master="oriental_ink_master" data-pptx-master-name="Oriental Xuan Paper"
+  data-pptx-layout="dual_pavilion" data-pptx-layout-name="Oriental Dual Scroll Comparison">
+  <defs>
+    <linearGradient id="oiCeladon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C6E6A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oiMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B8A85" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="oiMtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3F3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect id="oi-paper" x="0" y="0" width="1280" height="720" fill="#F7F3E8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-skywash" x="0" y="0" width="1280" height="240" fill="url(#oiCeladon)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-out" x="36" y="30" width="1208" height="660" fill="none" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-in" x="44" y="38" width="1192" height="644" fill="none" stroke="#8C7B65" stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-corners" d="M36 62 H62 V30 M1218 30 V62 H1244 M36 658 H62 V690 M1218 690 V658 H1244" fill="none" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-dp-seal" x="80" y="62" width="12" height="40" rx="2" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="oi-dp-hrule" x1="80" y1="118" x2="1200" y2="118" stroke="#8C7B65" stroke-opacity="0.5" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-dp-l" x="80" y="146" width="540" height="480" rx="8" fill="#FDFBF6" stroke="#8C7B65" stroke-opacity="0.6" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-dp-lh" x="80" y="146" width="540" height="54" rx="8" fill="#E8E1D1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-dp-r" x="660" y="146" width="540" height="480" rx="8" fill="#FDFBF6" stroke="#2C6E6A" stroke-width="1.6" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-dp-rh" x="660" y="146" width="540" height="54" rx="8" fill="#2C6E6A" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="oi-dp-title-slot" data-pptx-placeholder="title" data-pptx-bounds="108 54 960 56">
+    <text id="oi-dp-title-carrier" data-pptx-carrier="true" x="108" y="94" fill="#1C2826" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="oi-dp-lt-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="108 154 484 40">
+    <text id="oi-dp-lt-carrier" data-pptx-carrier="true" x="108" y="182" fill="#1C2826" font-size="21" font-weight="700">{{LEFT_TITLE}}</text>
+  </g>
+  <g id="oi-dp-lc-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="108 224 484 376">
+    <text id="oi-dp-lc-carrier" data-pptx-carrier="true" x="108" y="260" fill="#4A5D5A" font-size="19">{{LEFT_CONTENT}}</text>
+  </g>
+  <g id="oi-dp-rt-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="688 154 484 40">
+    <text id="oi-dp-rt-carrier" data-pptx-carrier="true" x="688" y="182" fill="#F7F3E8" font-size="21" font-weight="700">{{RIGHT_TITLE}}</text>
+  </g>
+  <g id="oi-dp-rc-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="688 224 484 376">
+    <text id="oi-dp-rc-carrier" data-pptx-carrier="true" x="688" y="260" fill="#1C2826" font-size="19">{{RIGHT_CONTENT}}</text>
+  </g>
+  <g id="oi-dp-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1108 644 100 32">
+    <text id="oi-dp-pnum-carrier" data-pptx-carrier="true" x="1208" y="666" fill="#8C7B65" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

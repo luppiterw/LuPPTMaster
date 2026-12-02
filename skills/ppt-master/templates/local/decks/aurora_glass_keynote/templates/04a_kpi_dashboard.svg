@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="aurora_content_master" data-pptx-master-name="Aurora Content"
+  data-pptx-layout="kpi_dashboard" data-pptx-layout-name="Aurora KPI and Trend Stage">
+  <defs>
+    <radialGradient id="agContentGlow" cx="0.78" cy="0.20" r="0.55" fx="0.78" fy="0.20">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090D1E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agBeamC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="agGlassC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="agGlassHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect id="ag-cnt-bg" x="0" y="0" width="1280" height="720" fill="#090D1E" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-glow" x="0" y="0" width="1280" height="720" fill="url(#agContentGlow)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-beam" x="0" y="0" width="1280" height="3" fill="url(#agBeamC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-cnt-pill" x="60" y="44" width="6" height="44" rx="3" fill="url(#agBeamC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="ag-cnt-hrule" x1="60" y1="106" x2="1220" y2="106" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="ag-cnt-frule" x1="60" y1="674" x2="1220" y2="674" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="kd-c1" x="60" y="128" width="372" height="142" rx="18" fill="url(#agGlassC)" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="kd-c2" x="454" y="128" width="372" height="142" rx="18" fill="url(#agGlassC)" stroke="#818CF8" stroke-opacity="0.40" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="kd-c3" x="848" y="128" width="372" height="142" rx="18" fill="url(#agGlassC)" stroke="#F472B6" stroke-opacity="0.40" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="kd-bar1" x="88" y="246" width="220" height="5" rx="2.5" fill="#22D3EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="kd-bar2" x="482" y="246" width="260" height="5" rx="2.5" fill="#818CF8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="kd-bar3" x="876" y="246" width="190" height="5" rx="2.5" fill="#F472B6" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="kd-stage" x="60" y="290" width="1160" height="366" rx="20" fill="url(#agGlassC)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="kd-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 38 920 56">
+    <text id="kd-title-carrier" data-pptx-carrier="true" x="84" y="76" fill="#F8FAFC" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="kd-sec-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="1020 44 200 40">
+    <text id="kd-sec-carrier" data-pptx-carrier="true" x="1220" y="69" fill="#22D3EE" font-size="14" font-weight="700" text-anchor="end">{{SECTION_NAME}}</text>
+  </g>
+  <g id="kd-k1-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="88 146 316 88">
+    <text id="kd-k1-carrier" data-pptx-carrier="true" x="88" y="196" fill="#F8FAFC" font-size="28" font-weight="700">{{KPI_1}}</text>
+  </g>
+  <g id="kd-k2-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="482 146 316 88">
+    <text id="kd-k2-carrier" data-pptx-carrier="true" x="482" y="196" fill="#F8FAFC" font-size="28" font-weight="700">{{KPI_2}}</text>
+  </g>
+  <g id="kd-k3-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="876 146 316 88">
+    <text id="kd-k3-carrier" data-pptx-carrier="true" x="876" y="196" fill="#F8FAFC" font-size="28" font-weight="700">{{KPI_3}}</text>
+  </g>
+  <g id="kd-chart-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="88 314 1104 318" data-pptx-binding="proxy">
+    <g id="kd-chart-content">
+    <text x="104" y="344" fill="#94A3B8" font-size="14" font-weight="700">QUARTERLY INFERENCE THROUGHPUT &amp; COST EFFICIENCY</text>
+    <line x1="120" y1="584" x2="1156" y2="584" stroke="#334155" stroke-width="1.5"/>
+    <line x1="120" y1="514" x2="1156" y2="514" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="120" y1="444" x2="1156" y2="444" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="120" y1="374" x2="1156" y2="374" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4"/>
+    <path d="M160 548 L340 512 L520 468 L700 432 L880 392 L1080 358 L1080 584 L160 584 Z" fill="#22D3EE" fill-opacity="0.14"/>
+    <path d="M160 548 L340 512 L520 468 L700 432 L880 392 L1080 358" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+    <path d="M160 564 L340 546 L520 530 L700 518 L880 502 L1080 488" fill="none" stroke="#F472B6" stroke-width="2.5" stroke-dasharray="8,4"/>
+    <circle cx="160" cy="548" r="6" fill="#22D3EE"/><circle cx="340" cy="512" r="6" fill="#22D3EE"/>
+    <circle cx="520" cy="468" r="6" fill="#22D3EE"/><circle cx="700" cy="432" r="6" fill="#22D3EE"/>
+    <circle cx="880" cy="392" r="6" fill="#22D3EE"/><circle cx="1080" cy="358" r="8" fill="#F8FAFC" stroke="#22D3EE" stroke-width="3"/>
+    <text x="160" y="612" text-anchor="middle" fill="#94A3B8" font-size="13">Q1</text>
+    <text x="340" y="612" text-anchor="middle" fill="#94A3B8" font-size="13">Q2</text>
+    <text x="520" y="612" text-anchor="middle" fill="#94A3B8" font-size="13">Q3</text>
+    <text x="700" y="612" text-anchor="middle" fill="#94A3B8" font-size="13">Q4</text>
+    <text x="880" y="612" text-anchor="middle" fill="#94A3B8" font-size="13">Q1 Next</text>
+    <text x="1080" y="612" text-anchor="middle" fill="#22D3EE" font-size="13" font-weight="700">v3.0 GA</text>
+    </g>
+  </g>
+  <g id="kd-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="6" data-pptx-bounds="1120 680 100 32">
+    <text id="kd-pnum-carrier" data-pptx-carrier="true" x="1220" y="700" fill="#64748B" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>
