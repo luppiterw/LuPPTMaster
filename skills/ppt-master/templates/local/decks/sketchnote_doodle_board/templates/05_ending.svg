@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Trebuchet MS, KaiTi, sans-serif"
+  data-pptx-master="sketchnote_master" data-pptx-master-name="Sketchnote Paper"
+  data-pptx-layout="closing" data-pptx-layout-name="Sketchnote Closing Doodle">
+  <rect id="sk-paper-bg" x="0" y="0" width="1280" height="720" fill="#FDFCF7" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-outer-sketch" d="M 50 23.5 Q 640.0 19.8 1230 23.2 Q 1255.8 23.2 1253.2 46 Q 1256.0 360.0 1252.8 674 Q 1255.2 699.5 1230 697.0 Q 640.0 700.4 50 696.8 Q 24.2 699.0 27.0 674 Q 24.0 360.0 26.8 46 Q 24.8 20.8 50 23.5 Z" fill="none" stroke="#1F1F1F" stroke-opacity="0.14" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-master-hatch-tl" d="M 52 34 L 58 26 M 60 34 L 66 26 M 68 34 L 74 26 M 76 34 L 82 26" fill="none" stroke="#71717A" stroke-width="1.6" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-master-hatch-br" d="M 1196 696 L 1202 688 M 1204 696 L 1210 688 M 1212 696 L 1218 688 M 1220 696 L 1226 688" fill="none" stroke="#71717A" stroke-width="1.6" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-end-box" d="M 208 145.5 Q 640.0 141.8 1072 145.2 Q 1101.8 145.2 1099.2 172 Q 1102.0 360.0 1098.8 548 Q 1101.2 577.5 1072 575.0 Q 640.0 578.4 208 574.8 Q 178.2 577.0 181.0 548 Q 178.0 360.0 180.8 172 Q 178.8 142.8 208 145.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-end-hatch" d="M 220 144 L 228 134 M 230 144 L 238 134 M 240 144 L 248 134 M 250 144 L 258 134 M 260 144 L 268 134 M 270 144 L 278 134 M 280 144 L 288 134 M 290 144 L 298 134 M 300 144 L 308 134 M 310 144 L 318 134 M 960 585 L 968 575 M 970 585 L 978 575 M 980 585 L 988 575 M 990 585 L 998 575 M 1000 585 L 1008 575 M 1010 585 L 1018 575 M 1020 585 L 1028 575 M 1030 585 L 1038 575 M 1040 585 L 1048 575 M 1050 585 L 1058 575" fill="none" stroke="#52525B" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-end-wash" d="M 400 294 Q 565.0 289 740.0 293.5 Q 884 291 890 305.0 Q 895 311.0 882 323 Q 690.0 327 515.0 322.5 Q 386 325 392 310.0 Q 385 304.0 400 294 Z" fill="#DDD6FE" fill-opacity="0.85" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-end-spark1" d="M 900 236 L 911 222 M 906 244 L 922 235 M 908 254 L 924 252" fill="none" stroke="#1F1F1F" stroke-width="2.6" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-end-spark2" d="M 380 236 L 369 222 M 374 244 L 358 235 M 372 254 L 356 252" fill="none" stroke="#1F1F1F" stroke-width="2.6" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-end-pill" d="M 298 457.5 Q 640.0 453.8 982 457.2 Q 1001.8 457.2 999.2 474 Q 1002.0 493.0 998.8 512 Q 1001.2 531.5 982 529.0 Q 640.0 532.4 298 528.8 Q 278.2 531.0 281.0 512 Q 278.0 493.0 280.8 474 Q 278.8 454.8 298 457.5 Z" fill="#CFE8FF" fill-opacity="0.7" stroke="#1F1F1F" stroke-width="2.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="sk-end-title-slot" data-pptx-placeholder="title" data-pptx-bounds="240 220 800 116">
+    <text id="sk-end-title-carrier" data-pptx-carrier="true" x="640" y="296" fill="#1F1F1F" font-size="52" font-weight="700" text-anchor="middle">{{THANK_YOU}}</text>
+  </g>
+  <g id="sk-end-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="260 356 760 72">
+    <text id="sk-end-msg-carrier" data-pptx-carrier="true" x="640" y="400" fill="#3F3F46" font-size="24" text-anchor="middle">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="sk-end-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="300 468 680 50">
+    <text id="sk-end-contact-carrier" data-pptx-carrier="true" x="640" y="502" fill="#1F1F1F" font-size="20" font-weight="700" text-anchor="middle">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

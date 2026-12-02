@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="STKaiti, KaiTi, SimSun, Georgia, serif"
+  data-pptx-master="oriental_ink_master" data-pptx-master-name="Oriental Xuan Paper"
+  data-pptx-layout="scroll_exhibit" data-pptx-layout-name="Celadon Scroll and Exhibit">
+  <defs>
+    <linearGradient id="oiCeladon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C6E6A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oiMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B8A85" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="oiMtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3F3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect id="oi-paper" x="0" y="0" width="1280" height="720" fill="#F7F3E8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-skywash" x="0" y="0" width="1280" height="240" fill="url(#oiCeladon)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-out" x="36" y="30" width="1208" height="660" fill="none" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-in" x="44" y="38" width="1192" height="644" fill="none" stroke="#8C7B65" stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-corners" d="M36 62 H62 V30 M1218 30 V62 H1244 M36 658 H62 V690 M1218 690 V658 H1244" fill="none" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-se-seal" x="80" y="62" width="12" height="40" rx="2" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="oi-se-hrule" x1="80" y1="118" x2="1200" y2="118" stroke="#8C7B65" stroke-opacity="0.5" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-se-main" x="80" y="142" width="760" height="484" rx="8" fill="#FDFBF6" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-se-side" x="868" y="142" width="332" height="484" rx="8" fill="#2C6E6A" fill-opacity="0.10" stroke="#2C6E6A" stroke-opacity="0.45" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="oi-se-title-slot" data-pptx-placeholder="title" data-pptx-bounds="108 54 960 56">
+    <text id="oi-se-title-carrier" data-pptx-carrier="true" x="108" y="94" fill="#1C2826" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="oi-se-canvas-slot" data-pptx-placeholder="object" data-pptx-idx="1" data-pptx-bounds="108 168 704 432" data-pptx-binding="proxy">
+    <g id="oi-se-canvas-content">
+    <text x="124" y="202" fill="#2C6E6A" font-size="18" font-weight="700">「道术相济」四重境界演进图谱</text>
+    <path d="M148 520 C280 490 400 420 540 340 S700 240 780 220 L780 548 L148 548 Z" fill="#2C6E6A" fill-opacity="0.14"/>
+    <path d="M148 520 C280 490 400 420 540 340 S700 240 780 220" fill="none" stroke="#2C6E6A" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="180" cy="512" r="8" fill="#B91C1C"/><text x="180" y="488" text-anchor="middle" fill="#1C2826" font-size="16" font-weight="700">器用之便</text>
+    <circle cx="368" cy="442" r="8" fill="#2C6E6A"/><text x="368" y="418" text-anchor="middle" fill="#1C2826" font-size="16" font-weight="700">法度之严谨</text>
+    <circle cx="556" cy="332" r="8" fill="#2C6E6A"/><text x="556" y="308" text-anchor="middle" fill="#1C2826" font-size="16" font-weight="700">术业之贯通</text>
+    <circle cx="748" cy="228" r="10" fill="#B91C1C"/><text x="732" y="204" text-anchor="middle" fill="#B91C1C" font-size="17" font-weight="700">大道至简</text>
+    <line x1="136" y1="548" x2="788" y2="548" stroke="#8C7B65" stroke-width="1.5"/>
+    </g>
+  </g>
+  <g id="oi-se-key-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="896 176 276 416">
+    <text id="oi-se-key-carrier" data-pptx-carrier="true" x="896" y="220" fill="#1C2826" font-size="22" font-weight="700">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="oi-se-src-slot" data-pptx-placeholder="footer" data-pptx-idx="3" data-pptx-bounds="80 644 920 32">
+    <text id="oi-se-src-carrier" data-pptx-carrier="true" x="80" y="666" fill="#8C7B65" font-size="14">{{SOURCE}}</text>
+  </g>
+  <g id="oi-se-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="4" data-pptx-bounds="1108 644 100 32">
+    <text id="oi-se-pnum-carrier" data-pptx-carrier="true" x="1208" y="666" fill="#8C7B65" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

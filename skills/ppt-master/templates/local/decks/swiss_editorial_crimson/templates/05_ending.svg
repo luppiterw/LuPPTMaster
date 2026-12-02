@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Arial, sans-serif"
+  data-pptx-master="swiss_poster_master" data-pptx-master-name="Swiss Poster"
+  data-pptx-layout="closing" data-pptx-layout-name="Swiss Split Poster Closing">
+  <rect id="sw-poster-bg" x="0" y="0" width="1280" height="720" fill="#111111" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="sw-poster-left" x="0" y="0" width="16" height="720" fill="#E11D48" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-poster-top" x1="64" y1="64" x2="1216" y2="64" stroke="#F6F5F0" stroke-opacity="0.25" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-poster-bot" x1="64" y1="656" x2="1216" y2="656" stroke="#F6F5F0" stroke-opacity="0.25" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="sw-end-disc" cx="1060" cy="280" r="140" fill="#E11D48" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="sw-end-foot" x="64" y="492" width="1152" height="136" fill="#F6F5F0" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="sw-end-bar" x="88" y="180" width="88" height="10" fill="#E11D48" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="sw-end-title-slot" data-pptx-placeholder="title" data-pptx-bounds="88 216 780 140">
+    <text id="sw-end-title-carrier" data-pptx-carrier="true" x="88" y="296" fill="#F6F5F0" font-size="58" font-weight="700">{{THANK_YOU}}</text>
+  </g>
+  <g id="sw-end-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="88 372 780 80">
+    <text id="sw-end-msg-carrier" data-pptx-carrier="true" x="88" y="418" fill="#D6D3D1" font-size="24">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="sw-end-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="96 524 1088 72">
+    <text id="sw-end-contact-carrier" data-pptx-carrier="true" x="96" y="568" fill="#111111" font-size="20" font-weight="700">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

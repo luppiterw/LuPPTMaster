@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Consolas, Microsoft YaHei, monospace"
+  data-pptx-master="pixel_terminal_master" data-pptx-master-name="Retro CRT Terminal"
+  data-pptx-layout="agenda" data-pptx-layout-name="Pixel Quest Select">
+  <rect id="px-bg" x="0" y="0" width="1280" height="720" fill="#07110C" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="px-grid" d="M 32 48 H 1248 M 32 96 H 1248 M 32 144 H 1248 M 32 192 H 1248 M 32 240 H 1248 M 32 288 H 1248 M 32 336 H 1248 M 32 384 H 1248 M 32 432 H 1248 M 32 480 H 1248 M 32 528 H 1248 M 32 576 H 1248 M 32 624 H 1248 M 32 672 H 1248" fill="none" stroke="#22C55E" stroke-opacity="0.08" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-win" x="28" y="22" width="1224" height="676" fill="none" stroke="#22C55E" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-topbar" x="28" y="22" width="1224" height="34" fill="#0F291E" stroke="#22C55E" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="px-prompt" x="48" y="44" fill="#22C55E" font-size="14" font-weight="700" data-pptx-layer="master" data-pptx-editable="false">root@ai-kernel:~/deck$ ./render --8bit-mode</text>
+  <rect id="px-btn1" x="1164" y="30" width="18" height="18" fill="#F59E0B" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-btn2" x="1190" y="30" width="18" height="18" fill="#06B6D4" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-btn3" x="1216" y="30" width="18" height="18" fill="#EF4444" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="px-t-1" x="68" y="148" width="556" height="224" fill="#0B1C14" stroke="#22C55E" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="px-t-2" x="656" y="148" width="556" height="224" fill="#0B1C14" stroke="#06B6D4" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="px-t-3" x="68" y="404" width="556" height="224" fill="#0B1C14" stroke="#F59E0B" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="px-t-4" x="656" y="404" width="556" height="224" fill="#0B1C14" stroke="#EC4899" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="px-t-n1" x="96" y="192" fill="#22C55E" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">[STAGE_01]</text>
+  <text id="px-t-n2" x="684" y="192" fill="#06B6D4" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">[STAGE_02]</text>
+  <text id="px-t-n3" x="96" y="448" fill="#F59E0B" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">[STAGE_03]</text>
+  <text id="px-t-n4" x="684" y="448" fill="#EC4899" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">[STAGE_04]</text>
+  <g id="px-t-title-slot" data-pptx-placeholder="title" data-pptx-bounds="68 72 1040 56">
+    <text id="px-t-title-carrier" data-pptx-carrier="true" x="68" y="112" fill="#4ADE80" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="px-t-i1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="96 216 500 128">
+    <text id="px-t-i1-carrier" data-pptx-carrier="true" x="96" y="262" fill="#ECFDF5" font-size="22" font-weight="700">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="px-t-i2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="684 216 500 128">
+    <text id="px-t-i2-carrier" data-pptx-carrier="true" x="684" y="262" fill="#ECFDF5" font-size="22" font-weight="700">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="px-t-i3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="96 472 500 128">
+    <text id="px-t-i3-carrier" data-pptx-carrier="true" x="96" y="518" fill="#ECFDF5" font-size="22" font-weight="700">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="px-t-i4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="684 472 500 128">
+    <text id="px-t-i4-carrier" data-pptx-carrier="true" x="684" y="518" fill="#ECFDF5" font-size="22" font-weight="700">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+  <g id="px-t-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1112 654 100 32">
+    <text id="px-t-pnum-carrier" data-pptx-carrier="true" x="1212" y="676" fill="#22C55E" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

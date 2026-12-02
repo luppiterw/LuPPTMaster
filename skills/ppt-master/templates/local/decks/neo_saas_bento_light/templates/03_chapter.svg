@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="neo_saas_master" data-pptx-master-name="Neo SaaS Light"
+  data-pptx-layout="section_header" data-pptx-layout-name="SaaS Floating Section Card">
+  <defs>
+    <radialGradient id="nsMesh1" cx="0.80" cy="0.20" r="0.52" fx="0.80" fy="0.20">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#E0F2FE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nsMesh2" cx="0.20" cy="0.80" r="0.48" fx="0.20" fy="0.80">
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nsAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <filter id="nsSoft" x="-12%" y="-15%" width="124%" height="136%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect id="ns-bg" x="0" y="0" width="1280" height="720" fill="#F8FAFC" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-m1" x="0" y="0" width="1280" height="720" fill="url(#nsMesh1)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-m2" x="0" y="0" width="1280" height="720" fill="url(#nsMesh2)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-topbar" x="0" y="0" width="1280" height="4" fill="url(#nsAccent)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ns-ch-card" x="140" y="160" width="1000" height="400" rx="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#nsSoft)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ns-ch-badge" x="200" y="236" width="144" height="144" rx="28" fill="url(#nsAccent)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="ns-ch-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="200 236 144 144">
+    <text id="ns-ch-num-carrier" data-pptx-carrier="true" x="272" y="328" fill="#FFFFFF" font-size="54" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="ns-ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="388 232 696 124">
+    <text id="ns-ch-title-carrier" data-pptx-carrier="true" x="388" y="304" fill="#0F172A" font-size="44" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="ns-ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="388 376 696 104">
+    <text id="ns-ch-desc-carrier" data-pptx-carrier="true" x="388" y="418" fill="#475569" font-size="22">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

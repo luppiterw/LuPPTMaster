@@ -21,7 +21,25 @@ Upstream (`hugohe3/ppt-master`) lists `/skills/ppt-master/templates/local/` in `
 3. **Never stage binary preview exports**: keep `**/exports/*_template_preview.pptx` local-only on disk. Any preview `.pptx` can be regenerated deterministically via `template_preview_pptx.py`.
 4. **Keep Python execution inside the project virtual environment**: use `D:\Projects\GithubProjects\ppt-master\venv\Scripts\python.exe`.
 
-## 2. Directory Layout
+## 2. Installed Template Catalog (13 Workspaces)
+
+| Kind | Template ID | Pages | Visual Direction & Best Fit |
+|---|---|---:|---|
+| `deck` | `sketchnote_doodle_board` | 6 | Hand-drawn whiteboard sketchnote with organic ink boxes, pastel marker swipes, pencil hatching, and lightbulb takeaway bar |
+| `deck` | `goodnotes_washi_journal` | 6 | Dot-grid study journal with colorful right binder tabs, tilted washi tape strips, and pastel sticky notes |
+| `deck` | `neobrutal_pop_studio` | 6 | Neo-brutalist maker showcase with 3px black borders, solid offset hard shadows, and high-saturation pop stickers |
+| `deck` | `retro_pixel_terminal` | 6 | Retro CRT phosphor terminal with 8-bit pixel monitor art, ASCII load bars, and red/green diff comparison |
+| `deck` | `oriental_ink_celadon` | 6 | Xuan-paper oriental ink landscape with layered celadon mountains, cinnabar red seals, and calligraphic serif type |
+| `deck` | `aurora_glass_keynote` | 6 | Dark flagship keynote with dual radial aurora spotlights, diagonal faux-glass cards, and tri-color laser ribbon |
+| `deck` | `cyber_blueprint_hud` | 6 | Engineering CAD 64px grid with optical corner reticles, 45-degree chamfered HUD bays, and system topology schematics |
+| `deck` | `neo_saas_bento_light` | 6 | Crisp light SaaS Bento grid over soft pastel radial mesh washes with subtle elevation shadows |
+| `deck` | `swiss_editorial_crimson` | 6 | Sharp zero-radius Swiss international grid with Bauhaus crimson geometry and full-bleed crimson section posters |
+| `deck` | `emerald_champagne_bp` | 6 | Deep imperial emerald satin paired with double champagne-gold frames, faceted crests, and executive financial exhibits |
+| `layout` | `modular_bento_169` | 5 | Brand-neutral 16:9 Bento structural grid ready to pair with any Brand or custom palette |
+| `brand` | `aurora_lab` | — | Indigo & pulse-cyan technical studio identity preset with two pure-vector SVG marks |
+| `style` | `ai_agent_showcase` | — | AI agent & engineering showcase method focusing on pipelines, guardrails, and benchmark trade-offs |
+
+## 3. Directory Layout
 
 ```text
 skills/ppt-master/templates/local/
@@ -45,7 +63,7 @@ skills/ppt-master/templates/local/
         └── exports/<deck_id>_template_preview.pptx     # local only, untracked
 ```
 
-## 3. Standard Operations
+## 4. Standard Operations
 
 ### Add or Update a Personal Template
 

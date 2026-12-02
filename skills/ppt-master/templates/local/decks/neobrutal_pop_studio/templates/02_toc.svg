@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="neobrutal_master" data-pptx-master-name="NeoBrutal Studio"
+  data-pptx-layout="agenda" data-pptx-layout-name="NeoBrutal Sticker Grid">
+  <rect id="nb-bg" x="0" y="0" width="1280" height="720" fill="#FFFDF5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="nb-topstrip" x="0" y="0" width="1280" height="12" fill="#111111" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot1" cx="44" cy="44" r="8" fill="#FB7185" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot2" cx="68" cy="44" r="8" fill="#FACC15" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot3" cx="92" cy="44" r="8" fill="#34D399" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="nb-t-1-sh" x="71" y="143" width="556" height="232" rx="18" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-1" x="64" y="136" width="556" height="232" rx="18" fill="#FACC15" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-2-sh" x="659" y="143" width="556" height="232" rx="18" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-2" x="652" y="136" width="556" height="232" rx="18" fill="#67E8F9" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-3-sh" x="71" y="411" width="556" height="232" rx="18" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-3" x="64" y="404" width="556" height="232" rx="18" fill="#FDA4AF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-4-sh" x="659" y="411" width="556" height="232" rx="18" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-t-4" x="652" y="404" width="556" height="232" rx="18" fill="#86EFAC" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="nb-t-b1" cx="120" cy="192" r="26" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="nb-t-n1" x="120" y="200" text-anchor="middle" fill="#111111" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <circle id="nb-t-b2" cx="708" cy="192" r="26" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="nb-t-n2" x="708" y="200" text-anchor="middle" fill="#111111" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <circle id="nb-t-b3" cx="120" cy="460" r="26" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="nb-t-n3" x="120" y="468" text-anchor="middle" fill="#111111" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <circle id="nb-t-b4" cx="708" cy="460" r="26" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="nb-t-n4" x="708" y="468" text-anchor="middle" fill="#111111" font-size="20" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <g id="nb-t-title-slot" data-pptx-placeholder="title" data-pptx-bounds="124 24 960 56">
+    <text id="nb-t-title-carrier" data-pptx-carrier="true" x="124" y="64" fill="#111111" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="nb-t-i1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="168 172 424 160">
+    <text id="nb-t-i1-carrier" data-pptx-carrier="true" x="168" y="220" fill="#111111" font-size="24" font-weight="700">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="nb-t-i2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="756 172 424 160">
+    <text id="nb-t-i2-carrier" data-pptx-carrier="true" x="756" y="220" fill="#111111" font-size="24" font-weight="700">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="nb-t-i3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="168 440 424 160">
+    <text id="nb-t-i3-carrier" data-pptx-carrier="true" x="168" y="488" fill="#111111" font-size="24" font-weight="700">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="nb-t-i4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="756 440 424 160">
+    <text id="nb-t-i4-carrier" data-pptx-carrier="true" x="756" y="488" fill="#111111" font-size="24" font-weight="700">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+  <g id="nb-t-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1108 668 100 32">
+    <text id="nb-t-pnum-carrier" data-pptx-carrier="true" x="1208" y="690" fill="#111111" font-size="14" font-weight="700" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

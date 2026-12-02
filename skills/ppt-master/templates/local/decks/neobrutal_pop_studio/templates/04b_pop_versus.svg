@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="neobrutal_master" data-pptx-master-name="NeoBrutal Studio"
+  data-pptx-layout="pop_versus" data-pptx-layout-name="NeoBrutal Split Cards">
+  <rect id="nb-bg" x="0" y="0" width="1280" height="720" fill="#FFFDF5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="nb-topstrip" x="0" y="0" width="1280" height="12" fill="#111111" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot1" cx="44" cy="44" r="8" fill="#FB7185" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot2" cx="68" cy="44" r="8" fill="#FACC15" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <circle id="nb-dot3" cx="92" cy="44" r="8" fill="#34D399" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="nb-pv-l-sh" x="71" y="127" width="552" height="524" rx="18" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-l" x="64" y="120" width="552" height="524" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-lh-sh" x="96" y="152" width="496" height="56" rx="12" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-lh" x="92" y="148" width="496" height="56" rx="12" fill="#FDA4AF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-r-sh" x="663" y="127" width="552" height="524" rx="18" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-r" x="656" y="120" width="552" height="524" rx="18" fill="#FACC15" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-rh-sh" x="688" y="152" width="496" height="56" rx="12" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="nb-pv-rh" x="684" y="148" width="496" height="56" rx="12" fill="#34D399" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="nb-pv-title-slot" data-pptx-placeholder="title" data-pptx-bounds="124 24 1060 56">
+    <text id="nb-pv-title-carrier" data-pptx-carrier="true" x="124" y="64" fill="#111111" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="nb-pv-lt-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="112 156 456 40">
+    <text id="nb-pv-lt-carrier" data-pptx-carrier="true" x="112" y="184" fill="#111111" font-size="20" font-weight="700">{{LEFT_TITLE}}</text>
+  </g>
+  <g id="nb-pv-lc-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="100 232 480 380">
+    <text id="nb-pv-lc-carrier" data-pptx-carrier="true" x="100" y="268" fill="#1F2937" font-size="19">{{LEFT_CONTENT}}</text>
+  </g>
+  <g id="nb-pv-rt-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="704 156 456 40">
+    <text id="nb-pv-rt-carrier" data-pptx-carrier="true" x="704" y="184" fill="#111111" font-size="20" font-weight="700">{{RIGHT_TITLE}}</text>
+  </g>
+  <g id="nb-pv-rc-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="692 232 480 380">
+    <text id="nb-pv-rc-carrier" data-pptx-carrier="true" x="692" y="268" fill="#111111" font-size="19" font-weight="700">{{RIGHT_CONTENT}}</text>
+  </g>
+  <g id="nb-pv-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1108 668 100 32">
+    <text id="nb-pv-pnum-carrier" data-pptx-carrier="true" x="1208" y="690" fill="#111111" font-size="14" font-weight="700" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

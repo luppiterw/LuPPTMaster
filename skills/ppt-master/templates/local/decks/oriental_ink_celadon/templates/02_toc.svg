@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="STKaiti, KaiTi, SimSun, Georgia, serif"
+  data-pptx-master="oriental_ink_master" data-pptx-master-name="Oriental Xuan Paper"
+  data-pptx-layout="agenda" data-pptx-layout-name="Oriental Four Scrolls Agenda">
+  <defs>
+    <linearGradient id="oiCeladon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C6E6A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oiMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B8A85" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="oiMtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3F3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F3E8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect id="oi-paper" x="0" y="0" width="1280" height="720" fill="#F7F3E8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-skywash" x="0" y="0" width="1280" height="240" fill="url(#oiCeladon)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-out" x="36" y="30" width="1208" height="660" fill="none" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-frame-in" x="44" y="38" width="1192" height="644" fill="none" stroke="#8C7B65" stroke-opacity="0.28" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="oi-corners" d="M36 62 H62 V30 M1218 30 V62 H1244 M36 658 H62 V690 M1218 690 V658 H1244" fill="none" stroke="#8C7B65" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="oi-t-s1" x="96" y="156" width="248" height="456" rx="6" fill="#FDFBF6" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-t-s2" x="376" y="156" width="248" height="456" rx="6" fill="#FDFBF6" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-t-s3" x="656" y="156" width="248" height="456" rx="6" fill="#FDFBF6" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="oi-t-s4" x="936" y="156" width="248" height="456" rx="6" fill="#FDFBF6" stroke="#8C7B65" stroke-opacity="0.55" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="oi-t-c1" cx="220" cy="220" r="28" fill="#2C6E6A" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="oi-t-n1" x="220" y="229" text-anchor="middle" fill="#F7F3E8" font-size="22" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">壹</text>
+  <circle id="oi-t-c2" cx="500" cy="220" r="28" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="oi-t-n2" x="500" y="229" text-anchor="middle" fill="#F7F3E8" font-size="22" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">贰</text>
+  <circle id="oi-t-c3" cx="780" cy="220" r="28" fill="#2C6E6A" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="oi-t-n3" x="780" y="229" text-anchor="middle" fill="#F7F3E8" font-size="22" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">叁</text>
+  <circle id="oi-t-c4" cx="1060" cy="220" r="28" fill="#B91C1C" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="oi-t-n4" x="1060" y="229" text-anchor="middle" fill="#F7F3E8" font-size="22" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">肆</text>
+  <g id="oi-t-title-slot" data-pptx-placeholder="title" data-pptx-bounds="96 58 1088 60">
+    <text id="oi-t-title-carrier" data-pptx-carrier="true" x="640" y="102" fill="#1C2826" font-size="34" font-weight="700" text-anchor="middle">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="oi-t-i1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="120 280 200 280">
+    <text id="oi-t-i1-carrier" data-pptx-carrier="true" x="220" y="332" fill="#1C2826" font-size="24" font-weight="700" text-anchor="middle">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="oi-t-i2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="400 280 200 280">
+    <text id="oi-t-i2-carrier" data-pptx-carrier="true" x="500" y="332" fill="#1C2826" font-size="24" font-weight="700" text-anchor="middle">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="oi-t-i3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="680 280 200 280">
+    <text id="oi-t-i3-carrier" data-pptx-carrier="true" x="780" y="332" fill="#1C2826" font-size="24" font-weight="700" text-anchor="middle">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="oi-t-i4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="960 280 200 280">
+    <text id="oi-t-i4-carrier" data-pptx-carrier="true" x="1060" y="332" fill="#1C2826" font-size="24" font-weight="700" text-anchor="middle">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+  <g id="oi-t-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1108 644 100 32">
+    <text id="oi-t-pnum-carrier" data-pptx-carrier="true" x="1208" y="666" fill="#8C7B65" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>
