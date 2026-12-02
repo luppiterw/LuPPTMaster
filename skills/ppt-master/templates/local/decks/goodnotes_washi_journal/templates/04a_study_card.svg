@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Calibri, STKaiti, KaiTi, sans-serif"
+  data-pptx-master="goodnotes_master" data-pptx-master-name="GoodNotes Page"
+  data-pptx-layout="study_card" data-pptx-layout-name="Journal Knowledge Card and Notes">
+  <rect id="gn-desk-bg" x="0" y="0" width="1280" height="720" fill="#EFEAE1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab1" x="1208" y="96" width="44" height="92" rx="8" fill="#FCA5A5" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab2" x="1208" y="204" width="44" height="92" rx="8" fill="#FDE047" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab3" x="1208" y="312" width="44" height="92" rx="8" fill="#86EFAC" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab4" x="1208" y="420" width="44" height="92" rx="8" fill="#93C5FD" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-page" x="40" y="28" width="1180" height="664" rx="18" fill="#FFFDF9" stroke="#D6D3D1" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="gn-grid" d="M 80 44 V 676 M 160 44 V 676 M 240 44 V 676 M 320 44 V 676 M 400 44 V 676 M 480 44 V 676 M 560 44 V 676 M 640 44 V 676 M 720 44 V 676 M 800 44 V 676 M 880 44 V 676 M 960 44 V 676 M 1040 44 V 676 M 1120 44 V 676 M 1200 44 V 676 M 56 84 H 1200 M 56 164 H 1200 M 56 244 H 1200 M 56 324 H 1200 M 56 404 H 1200 M 56 484 H 1200 M 56 564 H 1200 M 56 644 H 1200" fill="none" stroke="#E7E5E4" stroke-width="1" stroke-dasharray="2,6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-sc-hl" x="84" y="80" width="380" height="18" rx="6" fill="#FDE047" fill-opacity="0.8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-sc-main" x="84" y="128" width="700" height="504" rx="18" fill="#FFFFFF" stroke="#44403C" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-sc-side1" x="812" y="128" width="356" height="236" rx="18" fill="#DCFCE7" stroke="#44403C" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-sc-tp1" x="932" y="112" width="116" height="28" fill="#FDE047" fill-opacity="0.85" transform="rotate(-3 990 126)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-sc-side2" x="812" y="396" width="356" height="236" rx="18" fill="#FCE7F3" stroke="#44403C" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="gn-sc-title-slot" data-pptx-placeholder="title" data-pptx-bounds="84 42 980 56">
+    <text id="gn-sc-title-carrier" data-pptx-carrier="true" x="84" y="84" fill="#292524" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="gn-sc-canvas-slot" data-pptx-placeholder="object" data-pptx-idx="1" data-pptx-bounds="112 156 644 448" data-pptx-binding="proxy">
+    <g id="gn-sc-canvas-content">
+    <rect x="124" y="168" width="180" height="32" rx="16" fill="#E0F2FE" stroke="#44403C" stroke-width="1.5"/>
+    <text x="214" y="190" text-anchor="middle" fill="#0369A1" font-size="14" font-weight="700">核心拆解图谱</text>
+    <rect x="128" y="228" width="608" height="104" rx="14" fill="#FEFCE8" stroke="#44403C" stroke-width="1.6"/>
+    <text x="156" y="264" fill="#292524" font-size="19" font-weight="700">1. 先定目标锚点（Goal Anchor）</text>
+    <text x="156" y="300" fill="#57534E" font-size="16">把模糊需求翻译成可检验的输入输出契约，拒绝边做边猜</text>
+    <rect x="128" y="352" width="608" height="104" rx="14" fill="#F0FDF4" stroke="#44403C" stroke-width="1.6"/>
+    <text x="156" y="388" fill="#292524" font-size="19" font-weight="700">2. 分层加载上下文（Progressive Context）</text>
+    <text x="156" y="424" fill="#57534E" font-size="16">按需读取参考规范，把宝贵的注意力留给当前执行步骤</text>
+    <rect x="128" y="476" width="608" height="104" rx="14" fill="#EFF6FF" stroke="#44403C" stroke-width="1.6"/>
+    <text x="156" y="512" fill="#292524" font-size="19" font-weight="700">3. 确定性门禁收口（Quality Gate）</text>
+    <text x="156" y="548" fill="#57534E" font-size="16">脚本自动验算排版与结构完整性，零警告后再交付成品</text>
+    </g>
+  </g>
+  <g id="gn-sc-key-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="840 168 300 172">
+    <text id="gn-sc-key-carrier" data-pptx-carrier="true" x="840" y="212" fill="#14532D" font-size="20" font-weight="700">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="gn-sc-tip-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="840 432 300 172">
+    <text id="gn-sc-tip-carrier" data-pptx-carrier="true" x="840" y="476" fill="#831843" font-size="20" font-weight="700">{{KPI_1}}</text>
+  </g>
+  <g id="gn-sc-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="4" data-pptx-bounds="1080 646 100 32">
+    <text id="gn-sc-pnum-carrier" data-pptx-carrier="true" x="1180" y="668" fill="#78716C" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

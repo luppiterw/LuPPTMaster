@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif" data-pptx-master="neobrutal_master" data-pptx-master-name="NeoBrutal Studio" data-pptx-layout="cover" data-pptx-layout-name="NeoBrutal Pop Cover">
+  <rect id="nb-bg" x="0" y="0" width="1280" height="720" fill="#FFFDF5" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="nb-topstrip" x="0" y="0" width="1280" height="12" fill="#111111" data-pptx-layer="master" data-pptx-editable="false" />
+  <circle id="nb-dot1" cx="44" cy="44" r="8" fill="#FB7185" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false" />
+  <circle id="nb-dot2" cx="68" cy="44" r="8" fill="#FACC15" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false" />
+  <circle id="nb-dot3" cx="92" cy="44" r="8" fill="#34D399" stroke="#111111" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false" />
+  <rect id="nb-cv-hero-sh" x="72" y="104" width="712" height="540" rx="20" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-hero" x="64" y="96" width="712" height="540" rx="20" fill="#FACC15" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-pill-sh" x="108" y="136" width="208" height="42" rx="21" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-pill" x="104" y="132" width="208" height="42" rx="21" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false" />
+  <text id="nb-cv-ptxt" x="208" y="159" text-anchor="middle" fill="#111111" font-size="14" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">★ INDIE AI MAKER</text>
+  <rect id="nb-cv-r1-sh" x="820" y="104" width="396" height="252" rx="20" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-r1" x="812" y="96" width="396" height="252" rx="20" fill="#C084FC" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-r2-sh" x="820" y="388" width="396" height="256" rx="20" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-r2" x="812" y="380" width="396" height="256" rx="20" fill="#34D399" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-meta-sh" x="109" y="529" width="624" height="72" rx="14" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false" />
+  <rect id="nb-cv-meta" x="104" y="524" width="624" height="72" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false" />
+  <g id="nb-cv-title-slot" data-pptx-placeholder="title" data-pptx-bounds="104 196 632 172">
+    <text id="nb-cv-title-carrier" data-pptx-carrier="true" x="104" y="262" fill="#111111" font-size="52" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="nb-cv-sub-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="104 384 632 112">
+    <text id="nb-cv-sub-carrier" data-pptx-carrier="true" x="104" y="428" fill="#1F2937" font-size="24" font-weight="700">{{SUBTITLE}}</text>
+  </g>
+  <g id="nb-cv-author-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="128 536 356 48">
+    <text id="nb-cv-author-carrier" data-pptx-carrier="true" x="128" y="568" fill="#111111" font-size="20" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="nb-cv-date-slot" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="500 536 204 48">
+    <text id="nb-cv-date-carrier" data-pptx-carrier="true" x="704" y="568" fill="#E11D48" font-size="18" font-weight="700" text-anchor="end">{{DATE}}</text>
+  </g>
+  <g id="nb-cv-stickers-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="836 120 348 492" data-pptx-binding="proxy">
+    <g id="nb-cv-stickers-content" font-weight="700">
+    <text x="852" y="162" fill="#111111" font-size="15">SHIP SPEED</text>
+    <text x="852" y="232" fill="#FFFFFF" font-size="56">10x</text>
+    <text x="852" y="276" fill="#111111" font-size="18">Idea → Production in Weekend</text>
+    <text x="852" y="428" fill="#111111" font-size="15">OPEN SOURCE STARS</text>
+    <text x="852" y="498" fill="#111111" font-size="52">24.6K ★</text>
+    <text x="852" y="546" fill="#111111" font-size="18">#1 Product of the Week</text>
+    </g>
+  </g>
+</svg>

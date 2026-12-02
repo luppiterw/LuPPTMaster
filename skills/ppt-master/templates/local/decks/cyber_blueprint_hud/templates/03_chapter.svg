@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Consolas, Segoe UI, sans-serif"
+  data-pptx-master="blueprint_hud_master" data-pptx-master-name="Cyber Blueprint HUD"
+  data-pptx-layout="section_header" data-pptx-layout-name="Blueprint HUD Section">
+  <rect id="cb-bg" x="0" y="0" width="1280" height="720" fill="#071324" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="cb-grid" d="M 64 0 V 720 M 128 0 V 720 M 192 0 V 720 M 256 0 V 720 M 320 0 V 720 M 384 0 V 720 M 448 0 V 720 M 512 0 V 720 M 576 0 V 720 M 640 0 V 720 M 704 0 V 720 M 768 0 V 720 M 832 0 V 720 M 896 0 V 720 M 960 0 V 720 M 1024 0 V 720 M 1088 0 V 720 M 1152 0 V 720 M 1216 0 V 720 M 0 64 H 1280 M 0 128 H 1280 M 0 192 H 1280 M 0 256 H 1280 M 0 320 H 1280 M 0 384 H 1280 M 0 448 H 1280 M 0 512 H 1280 M 0 576 H 1280 M 0 640 H 1280 M 0 704 H 1280" fill="none" stroke="#1E3A5F" stroke-opacity="0.38" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="cb-reticles" d="M 28 56 V 28 H 56 M 1224 28 H 1252 V 56 M 28 664 V 692 H 56 M 1224 692 H 1252 V 664" fill="none" stroke="#00E5FF" stroke-width="2.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="cb-hdr-line" x1="56" y1="96" x2="1224" y2="96" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="cb-telemetry" x="1220" y="46" text-anchor="end" fill="#00E5FF" fill-opacity="0.65" font-size="11" font-weight="700" data-pptx-layer="master" data-pptx-editable="false">CAD.SPEC // 1280x720 // REV 6.10</text>
+  <polygon id="cb-ch-bay" points="148,176 1132,176 1160,204 1160,532 1132,560 148,560 120,532 120,204" fill="#0C1E36" stroke="#00E5FF" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="cb-ch-num" points="192,244 320,244 340,264 340,392 320,412 192,412 172,392 172,264" fill="#071324" stroke="#FBBF24" stroke-width="2.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="cb-ch-n-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="172 244 168 168">
+    <text id="cb-ch-n-carrier" data-pptx-carrier="true" x="256" y="348" fill="#FBBF24" font-size="56" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="cb-ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="384 240 728 124">
+    <text id="cb-ch-title-carrier" data-pptx-carrier="true" x="384" y="312" fill="#ECF8FF" font-size="44" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="cb-ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="384 384 728 104">
+    <text id="cb-ch-desc-carrier" data-pptx-carrier="true" x="384" y="426" fill="#7DA2C4" font-size="21">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

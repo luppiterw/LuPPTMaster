@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif"
+  data-pptx-master="aurora_hero_master" data-pptx-master-name="Aurora Hero"
+  data-pptx-layout="section_header" data-pptx-layout-name="Aurora Section Wave">
+  <defs>
+    <radialGradient id="agOrbTop" cx="0.82" cy="0.22" r="0.58" fx="0.82" fy="0.22">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.50"/>
+      <stop offset="52%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060916" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agOrbBot" cx="0.16" cy="0.86" r="0.50" fx="0.16" fy="0.86">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060916" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="agGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="agLift" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect id="ag-hero-bg" x="0" y="0" width="1280" height="720" fill="#060916" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-hero-orb1" x="0" y="0" width="1280" height="720" fill="url(#agOrbTop)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-hero-orb2" x="0" y="0" width="1280" height="720" fill="url(#agOrbBot)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-hero-beam" x="0" y="0" width="1280" height="4" fill="url(#agBeam)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="ag-hero-border" x="32" y="28" width="1216" height="664" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="ch-wave-1" d="M40 560 C340 420 680 680 1240 460" fill="none" stroke="url(#agBeam)" stroke-width="3" stroke-opacity="0.65" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="ch-wave-2" d="M40 610 C380 490 720 700 1240 530" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.30" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ch-glass-card" x="112" y="168" width="1056" height="340" rx="28" fill="url(#agGlass)" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1.5" filter="url(#agLift)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ch-num-box" x="160" y="232" width="136" height="136" rx="26" fill="#0B1228" stroke="url(#agBeam)" stroke-width="2.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="ch-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="160 232 136 136">
+    <text id="ch-num-carrier" data-pptx-carrier="true" x="228" y="318" fill="#22D3EE" font-size="52" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="336 220 784 128">
+    <text id="ch-title-carrier" data-pptx-carrier="true" x="336" y="292" fill="#F8FAFC" font-size="46" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="336 360 784 100">
+    <text id="ch-desc-carrier" data-pptx-carrier="true" x="336" y="402" fill="#94A3B8" font-size="22">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>

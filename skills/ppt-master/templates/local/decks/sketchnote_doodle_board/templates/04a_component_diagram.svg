@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Trebuchet MS, KaiTi, sans-serif"
+  data-pptx-master="sketchnote_master" data-pptx-master-name="Sketchnote Paper"
+  data-pptx-layout="component_diagram" data-pptx-layout-name="Sketchnote Architecture and Takeaway">
+  <rect id="sk-paper-bg" x="0" y="0" width="1280" height="720" fill="#FDFCF7" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-outer-sketch" d="M 50 23.5 Q 640.0 19.8 1230 23.2 Q 1255.8 23.2 1253.2 46 Q 1256.0 360.0 1252.8 674 Q 1255.2 699.5 1230 697.0 Q 640.0 700.4 50 696.8 Q 24.2 699.0 27.0 674 Q 24.0 360.0 26.8 46 Q 24.8 20.8 50 23.5 Z" fill="none" stroke="#1F1F1F" stroke-opacity="0.14" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-master-hatch-tl" d="M 52 34 L 58 26 M 60 34 L 66 26 M 68 34 L 74 26 M 76 34 L 82 26" fill="none" stroke="#71717A" stroke-width="1.6" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-master-hatch-br" d="M 1196 696 L 1202 688 M 1204 696 L 1210 688 M 1212 696 L 1218 688 M 1220 696 L 1226 688" fill="none" stroke="#71717A" stroke-width="1.6" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-cd-twash" d="M 400 76 Q 565.0 71 740.0 75.5 Q 884 73 890 81.0 Q 895 87.0 882 93 Q 690.0 97 515.0 92.5 Q 386 95 392 86.0 Q 385 80.0 400 76 Z" fill="#DDD6FE" fill-opacity="0.85" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-tspark" d="M 906 46 L 917 32 M 912 54 L 928 45 M 914 64 L 930 62" fill="none" stroke="#1F1F1F" stroke-width="2.5" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-bigbox" d="M 208 123.5 Q 640.0 119.8 1072 123.2 Q 1101.8 123.2 1099.2 150 Q 1102.0 348.0 1098.8 546 Q 1101.2 575.5 1072 573.0 Q 640.0 576.4 208 572.8 Q 178.2 575.0 181.0 546 Q 178.0 348.0 180.8 150 Q 178.8 120.8 208 123.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.6" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-hatch1" d="M 212 122 L 220 112 M 222 122 L 230 112 M 232 122 L 240 112 M 242 122 L 250 112 M 252 122 L 260 112 M 262 122 L 270 112 M 272 122 L 280 112 M 282 122 L 290 112" fill="none" stroke="#52525B" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-hatch2" d="M 996 122 L 1004 112 M 1006 122 L 1014 112 M 1016 122 L 1024 112 M 1026 122 L 1034 112 M 1036 122 L 1044 112 M 1046 122 L 1054 112 M 1056 122 L 1064 112" fill="none" stroke="#52525B" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-hatch3" d="M 216 583 L 224 574 M 226 583 L 234 574 M 236 583 L 244 574 M 246 583 L 254 574 M 256 583 L 264 574 M 266 583 L 274 574 M 276 583 L 284 574 M 286 583 L 294 574" fill="none" stroke="#52525B" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-badge" d="M 546 104 Q 608.8 99 681.6 103.5 Q 738 101 744 120.0 Q 749 126.0 736 143 Q 660.8 147 588.0 142.5 Q 532 145 538 125.0 Q 531 119.0 546 104 Z" fill="#DDD6FE" fill-opacity="0.95" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-botbox" d="M 134 609.5 Q 666.0 605.8 1198 609.2 Q 1215.8 609.2 1213.2 624 Q 1216.0 642.0 1212.8 660 Q 1215.2 677.5 1198 675.0 Q 666.0 678.4 134 674.8 Q 116.2 677.0 119.0 660 Q 116.0 642.0 118.8 624 Q 116.8 606.8 134 609.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-kwash" d="M 144 624 Q 190.0 619 246.0 623.5 Q 288 621 294 639.0 Q 299 645.0 286 661 Q 230.0 665 174.0 660.5 Q 130 663 136 644.0 Q 129 638.0 144 624 Z" fill="#DDD6FE" fill-opacity="0.9" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-bulb" d="M 65 646 C 58 636 60 620 76 620 C 92 620 94 636 87 646 L 84 654 L 68 654 Z" fill="#FEF08A" stroke="#1F1F1F" stroke-width="2.3" stroke-linejoin="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-base" d="M 69 658 L 83 658 M 71 662 L 81 662 M 76 654 L 76 642" fill="none" stroke="#1F1F1F" stroke-width="2.2" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-cd-rays" d="M 76 614 L 76 607 M 58 621 L 52 616 M 94 621 L 100 616 M 54 636 L 47 636 M 98 636 L 105 636" fill="none" stroke="#1F1F1F" stroke-width="2" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="sk-cd-title-slot" data-pptx-placeholder="title" data-pptx-bounds="220 26 840 66">
+    <text id="sk-cd-title-carrier" data-pptx-carrier="true" x="640" y="72" fill="#1F1F1F" font-size="38" font-weight="700" text-anchor="middle">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="sk-cd-sec-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="540 102 200 42">
+    <text id="sk-cd-sec-carrier" data-pptx-carrier="true" x="640" y="132" fill="#1F1F1F" font-size="22" font-weight="700" text-anchor="middle">{{SECTION_NAME}}</text>
+  </g>
+  <g id="sk-cd-canvas-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="206 158 868 396" data-pptx-binding="proxy">
+    <g id="sk-cd-canvas-content">
+    <path d="M 240 171.5 Q 348.0 167.8 456 171.2 Q 477.8 171.2 475.2 190 Q 478.0 295.0 474.8 400 Q 477.2 421.5 456 419.0 Q 348.0 422.4 240 418.8 Q 218.2 421.0 221.0 400 Q 218.0 295.0 220.8 190 Q 218.8 168.8 240 171.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.3"/>
+    <path d="M 248 186 Q 315.0 181 392.0 185.5 Q 452 183 458 204.0 Q 463 210.0 450 229 Q 370.0 233 293.0 228.5 Q 234 231 240 209.0 Q 233 203.0 248 186 Z" fill="#CFE8FF" fill-opacity="0.85"/>
+    <text x="348" y="214" text-anchor="middle" fill="#1F1F1F" font-size="20" font-weight="700">Context（眼睛）</text>
+    <path d="M 312 262 Q 348 238 384 262 Q 348 286 312 262 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.2"/>
+    <circle cx="348" cy="262" r="7" fill="#1F1F1F"/>
+    <line x1="244" y1="296" x2="452" y2="296" stroke="#71717A" stroke-width="1.4"/>
+    <text x="252" y="328" fill="#27272A" font-size="16">• 用户输入与目标</text>
+    <text x="252" y="358" fill="#27272A" font-size="16">• 历史记忆与状态</text>
+    <text x="252" y="388" fill="#27272A" font-size="16">• 外部知识库检索</text>
+
+    <path d="M 484 288 L 506 288 M 498 281 L 508 288 L 498 295" fill="none" stroke="#1F1F1F" stroke-width="2.3" stroke-linecap="round"/>
+
+    <path d="M 532 171.5 Q 640.0 167.8 748 171.2 Q 769.8 171.2 767.2 190 Q 770.0 295.0 766.8 400 Q 769.2 421.5 748 419.0 Q 640.0 422.4 532 418.8 Q 510.2 421.0 513.0 400 Q 510.0 295.0 512.8 190 Q 510.8 168.8 532 171.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.3"/>
+    <path d="M 540 186 Q 607.0 181 684.0 185.5 Q 744 183 750 204.0 Q 755 210.0 742 229 Q 662.0 233 585.0 228.5 Q 526 231 532 209.0 Q 525 203.0 540 186 Z" fill="#CFE8FF" fill-opacity="0.85"/>
+    <text x="640" y="214" text-anchor="middle" fill="#1F1F1F" font-size="20" font-weight="700">LLM（大脑）</text>
+    <path d="M 618 262 C 612 246 636 240 640 252 C 646 240 668 246 662 262 C 672 272 656 286 640 280 C 624 286 608 272 618 262 Z" fill="#FEF9C3" stroke="#1F1F1F" stroke-width="2.2"/>
+    <line x1="536" y1="296" x2="744" y2="296" stroke="#71717A" stroke-width="1.4"/>
+    <text x="548" y="328" fill="#27272A" font-size="16">• 意图理解与拆解</text>
+    <text x="548" y="358" fill="#27272A" font-size="16">• 多步逻辑推理</text>
+    <text x="548" y="388" fill="#27272A" font-size="16">• 动态路径决策</text>
+
+    <path d="M 776 288 L 798 288 M 790 281 L 800 288 L 790 295" fill="none" stroke="#1F1F1F" stroke-width="2.3" stroke-linecap="round"/>
+
+    <path d="M 824 171.5 Q 932.0 167.8 1040 171.2 Q 1061.8 171.2 1059.2 190 Q 1062.0 295.0 1058.8 400 Q 1061.2 421.5 1040 419.0 Q 932.0 422.4 824 418.8 Q 802.2 421.0 805.0 400 Q 802.0 295.0 804.8 190 Q 802.8 168.8 824 171.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.3"/>
+    <path d="M 832 186 Q 899.0 181 976.0 185.5 Q 1036 183 1042 204.0 Q 1047 210.0 1034 229 Q 954.0 233 877.0 228.5 Q 818 231 824 209.0 Q 817 203.0 832 186 Z" fill="#CFE8FF" fill-opacity="0.85"/>
+    <text x="932" y="214" text-anchor="middle" fill="#1F1F1F" font-size="20" font-weight="700">Tools（手脚）</text>
+    <circle cx="932" cy="262" r="14" fill="#DDD6FE" stroke="#1F1F1F" stroke-width="2.2"/>
+    <circle cx="932" cy="262" r="5" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1.8"/>
+    <line x1="828" y1="296" x2="1036" y2="296" stroke="#71717A" stroke-width="1.4"/>
+    <text x="836" y="328" fill="#27272A" font-size="16">• 搜索与读写文件</text>
+    <text x="836" y="358" fill="#27272A" font-size="16">• 代码沙箱与计算</text>
+    <text x="836" y="388" fill="#27272A" font-size="16">• 外部 API 与终端</text>
+
+    <path d="M 238 445.5 Q 640.0 441.8 1042 445.2 Q 1061.8 445.2 1059.2 462 Q 1062.0 492.0 1058.8 522 Q 1061.2 541.5 1042 539.0 Q 640.0 542.4 238 538.8 Q 218.2 541.0 221.0 522 Q 218.0 492.0 220.8 462 Q 218.8 442.8 238 445.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.3"/>
+    <path d="M 254 458 Q 521.2 453 798.4 457.5 Q 1030 455 1036 470.0 Q 1041 476.0 1028 489 Q 719.2 493 442.0 488.5 Q 240 491 246 475.0 Q 239 469.0 254 458 Z" fill="#CFE8FF" fill-opacity="0.72"/>
+    <text x="640" y="480" text-anchor="middle" fill="#1F1F1F" font-size="19" font-weight="700">Harness（运行支撑底座）</text>
+    <text x="640" y="518" text-anchor="middle" fill="#27272A" font-size="16">上下文裁剪 · 工具沙箱权限 · 状态持久化 · 结果校验门禁 · 自动错误恢复</text>
+    </g>
+  </g>
+  <g id="sk-cd-key-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="142 618 980 48">
+    <text id="sk-cd-key-carrier" data-pptx-carrier="true" x="142" y="650" fill="#1F1F1F" font-size="20" font-weight="700">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="sk-cd-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="4" data-pptx-bounds="1132 622 72 40">
+    <text id="sk-cd-pnum-carrier" data-pptx-carrier="true" x="1198" y="650" fill="#52525B" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

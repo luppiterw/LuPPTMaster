@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Calibri, Arial, sans-serif"
+  data-pptx-master="emerald_content_master" data-pptx-master-name="Emerald Content"
+  data-pptx-layout="agenda" data-pptx-layout-name="Emerald Gold Spine Agenda">
+  <defs>
+    <linearGradient id="emGoldC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9E7B1B"/>
+    </linearGradient>
+    <filter id="emCardShadow" x="-12%" y="-15%" width="124%" height="136%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#062C24" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect id="em-cnt-bg" x="0" y="0" width="1280" height="720" fill="#F8FAF8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-cnt-top1" x="0" y="0" width="1280" height="6" fill="#062C24" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-cnt-top2" x="0" y="6" width="1280" height="2" fill="url(#emGoldC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <polygon id="em-cnt-diamond" points="68,48 76,56 68,64 60,56" fill="#D4AF37" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="em-cnt-hrule" x1="60" y1="108" x2="1220" y2="108" stroke="#D1DBD6" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="em-cnt-frule" x1="60" y1="672" x2="1220" y2="672" stroke="#D1DBD6" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="em-t-spine" x1="112" y1="156" x2="112" y2="612" stroke="#D4AF37" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-t-c1" x="152" y="136" width="620" height="104" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-t-c2" x="152" y="260" width="620" height="104" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-t-c3" x="152" y="384" width="620" height="104" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-t-c4" x="152" y="508" width="620" height="104" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="em-t-d1" cx="112" cy="188" r="18" fill="#062C24" stroke="#D4AF37" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="em-t-n1" x="112" y="193" text-anchor="middle" fill="#EED99B" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <circle id="em-t-d2" cx="112" cy="312" r="18" fill="#062C24" stroke="#D4AF37" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="em-t-n2" x="112" y="317" text-anchor="middle" fill="#EED99B" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <circle id="em-t-d3" cx="112" cy="436" r="18" fill="#062C24" stroke="#D4AF37" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="em-t-n3" x="112" y="441" text-anchor="middle" fill="#EED99B" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <circle id="em-t-d4" cx="112" cy="560" r="18" fill="#062C24" stroke="#D4AF37" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="em-t-n4" x="112" y="565" text-anchor="middle" fill="#EED99B" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <rect id="em-t-panel" x="804" y="136" width="416" height="476" rx="12" fill="#062C24" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-t-pgold" x="804" y="136" width="416" height="5" fill="url(#emGoldC)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="em-t-title-slot" data-pptx-placeholder="title" data-pptx-bounds="92 32 960 56">
+    <text id="em-t-title-carrier" data-pptx-carrier="true" x="92" y="72" fill="#0F2922" font-size="30" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="em-t-i1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="184 156 560 64">
+    <text id="em-t-i1-carrier" data-pptx-carrier="true" x="184" y="196" fill="#0F2922" font-size="22" font-weight="700">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="em-t-i2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="184 280 560 64">
+    <text id="em-t-i2-carrier" data-pptx-carrier="true" x="184" y="320" fill="#0F2922" font-size="22" font-weight="700">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="em-t-i3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="184 404 560 64">
+    <text id="em-t-i3-carrier" data-pptx-carrier="true" x="184" y="444" fill="#0F2922" font-size="22" font-weight="700">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="em-t-i4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="184 528 560 64">
+    <text id="em-t-i4-carrier" data-pptx-carrier="true" x="184" y="568" fill="#0F2922" font-size="22" font-weight="700">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+  <g id="em-t-side-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="832 168 360 420" data-pptx-binding="proxy">
+    <g id="em-t-side-content">
+    <text x="844" y="200" fill="#D4AF37" font-size="13" font-weight="700" letter-spacing="1.5">INVESTMENT THESIS</text>
+    <text x="844" y="242" fill="#F9FAF8" font-size="22" font-weight="700">高壁垒与确定性现金流</text>
+    <line x1="844" y1="264" x2="1172" y2="264" stroke="#D4AF37" stroke-opacity="0.4"/>
+    <text x="844" y="312" fill="#EED99B" font-size="32" font-weight="700">+68.5%</text>
+    <text x="844" y="340" fill="#C8D9D2" font-size="14">三年复合营收增长率（CAGR）</text>
+    <text x="844" y="408" fill="#EED99B" font-size="32" font-weight="700">76.2%</text>
+    <text x="844" y="436" fill="#C8D9D2" font-size="14">综合毛利率稳居行业第一梯队</text>
+    <rect x="844" y="480" width="332" height="76" rx="8" fill="#0A3D32" stroke="#D4AF37" stroke-opacity="0.35"/>
+    <text x="864" y="512" fill="#F9FAF8" font-size="14" font-weight="700">核心审计口径</text>
+    <text x="864" y="538" fill="#C8D9D2" font-size="13">经四大审计准则核验之经营实绩</text>
+    </g>
+  </g>
+  <g id="em-t-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="6" data-pptx-bounds="1120 678 100 32">
+    <text id="em-t-pnum-carrier" data-pptx-carrier="true" x="1220" y="698" fill="#5C6F68" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Arial, sans-serif"
+  data-pptx-master="swiss_paper_master" data-pptx-master-name="Swiss Paper"
+  data-pptx-layout="cover" data-pptx-layout-name="Swiss Bauhaus Cover">
+  <rect id="sw-paper-bg" x="0" y="0" width="1280" height="720" fill="#F6F5F0" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="sw-top-red" x="0" y="0" width="1280" height="8" fill="#E11D48" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-grid-top" x1="56" y1="96" x2="1224" y2="96" stroke="#111111" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-grid-bot" x1="56" y1="668" x2="1224" y2="668" stroke="#111111" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="sw-corner-sq" x="56" y="42" width="16" height="16" fill="#E11D48" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="sw-cv-vline" x1="816" y1="96" x2="816" y2="668" stroke="#111111" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="sw-cv-kicker" x="84" y="56" fill="#111111" font-size="13" font-weight="700" letter-spacing="2" data-pptx-layer="layout" data-pptx-editable="false">SWISS INTERNATIONAL EDITION // NO. 01</text>
+  <rect id="sw-cv-art-blk" x="848" y="128" width="376" height="332" fill="#111111" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="sw-cv-disc" cx="1036" cy="294" r="118" fill="#E11D48" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="sw-cv-wedge" points="918,412 1036,176 1036,412" fill="#F6F5F0" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="sw-cv-redbar" x="56" y="140" width="96" height="12" fill="#E11D48" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="sw-cv-mrule" x1="56" y1="528" x2="784" y2="528" stroke="#111111" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="sw-cv-meta-box" x="848" y="484" width="376" height="156" fill="#EAE7DF" stroke="#111111" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="sw-cv-title-slot" data-pptx-placeholder="title" data-pptx-bounds="56 180 728 184">
+    <text id="sw-cv-title-carrier" data-pptx-carrier="true" x="56" y="246" fill="#111111" font-size="54" font-weight="700">{{TITLE}}</text>
+  </g>
+  <g id="sw-cv-sub-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="56 384 728 116">
+    <text id="sw-cv-sub-carrier" data-pptx-carrier="true" x="56" y="426" fill="#57534E" font-size="24">{{SUBTITLE}}</text>
+  </g>
+  <g id="sw-cv-author-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="56 556 440 52">
+    <text id="sw-cv-author-carrier" data-pptx-carrier="true" x="56" y="590" fill="#111111" font-size="20" font-weight="700">{{AUTHOR}}</text>
+  </g>
+  <g id="sw-cv-date-slot" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="520 556 264 52">
+    <text id="sw-cv-date-carrier" data-pptx-carrier="true" x="784" y="590" fill="#E11D48" font-size="18" font-weight="700" text-anchor="end">{{DATE}}</text>
+  </g>
+  <g id="sw-cv-note-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="868 504 336 118" data-pptx-binding="proxy">
+    <g id="sw-cv-note-content">
+    <text x="876" y="532" fill="#E11D48" font-size="12" font-weight="700" letter-spacing="1">DESIGN MANIFESTO</text>
+    <text x="876" y="564" fill="#111111" font-size="18" font-weight="700">秩序、网格与绝对清晰度</text>
+    <text x="876" y="596" fill="#57534E" font-size="14">零冗余装饰 · 强对比视觉锚点</text>
+    </g>
+  </g>
+</svg>

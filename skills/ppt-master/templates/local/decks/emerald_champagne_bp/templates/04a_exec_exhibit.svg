@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, Calibri, Arial, sans-serif"
+  data-pptx-master="emerald_content_master" data-pptx-master-name="Emerald Content"
+  data-pptx-layout="exec_exhibit" data-pptx-layout-name="Emerald KPI and Revenue Exhibit">
+  <defs>
+    <linearGradient id="emGoldC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9E7B1B"/>
+    </linearGradient>
+    <filter id="emCardShadow" x="-12%" y="-15%" width="124%" height="136%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#062C24" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect id="em-cnt-bg" x="0" y="0" width="1280" height="720" fill="#F8FAF8" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-cnt-top1" x="0" y="0" width="1280" height="6" fill="#062C24" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-cnt-top2" x="0" y="6" width="1280" height="2" fill="url(#emGoldC)" data-pptx-layer="master" data-pptx-editable="false"/>
+  <polygon id="em-cnt-diamond" points="68,48 76,56 68,64 60,56" fill="#D4AF37" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="em-cnt-hrule" x1="60" y1="108" x2="1220" y2="108" stroke="#D1DBD6" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="em-cnt-frule" x1="60" y1="672" x2="1220" y2="672" stroke="#D1DBD6" stroke-width="1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="em-ex-k1" x="60" y="126" width="272" height="124" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k1t" x="60" y="126" width="272" height="4" fill="#062C24" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k2" x="356" y="126" width="272" height="124" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k2t" x="356" y="126" width="272" height="4" fill="url(#emGoldC)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k3" x="652" y="126" width="272" height="124" rx="10" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k3t" x="652" y="126" width="272" height="4" fill="#062C24" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k4" x="948" y="126" width="272" height="124" rx="10" fill="#062C24" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-k4t" x="948" y="126" width="272" height="4" fill="url(#emGoldC)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="em-ex-panel" x="60" y="272" width="1160" height="382" rx="12" fill="#FFFFFF" stroke="#D1DBD6" stroke-width="1" filter="url(#emCardShadow)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="em-ex-title-slot" data-pptx-placeholder="title" data-pptx-bounds="92 32 1080 56">
+    <text id="em-ex-title-carrier" data-pptx-carrier="true" x="92" y="72" fill="#0F2922" font-size="28" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="em-ex-s1-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="84 148 224 84">
+    <text id="em-ex-s1-carrier" data-pptx-carrier="true" x="84" y="198" fill="#062C24" font-size="26" font-weight="700">{{KPI_1}}</text>
+  </g>
+  <g id="em-ex-s2-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="380 148 224 84">
+    <text id="em-ex-s2-carrier" data-pptx-carrier="true" x="380" y="198" fill="#9E7B1B" font-size="26" font-weight="700">{{KPI_2}}</text>
+  </g>
+  <g id="em-ex-s3-slot" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="676 148 224 84">
+    <text id="em-ex-s3-carrier" data-pptx-carrier="true" x="676" y="198" fill="#062C24" font-size="26" font-weight="700">{{KPI_3}}</text>
+  </g>
+  <g id="em-ex-s4-slot" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="972 148 224 84">
+    <text id="em-ex-s4-carrier" data-pptx-carrier="true" x="972" y="196" fill="#EED99B" font-size="22" font-weight="700">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="em-ex-chart-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="92 296 1096 336" data-pptx-binding="proxy">
+    <g id="em-ex-chart-content">
+    <text x="104" y="326" fill="#0F2922" font-size="15" font-weight="700">年度经常性收入（ARR）与经营性净利率双轨演进（单位：亿元）</text>
+    <line x1="120" y1="584" x2="1148" y2="584" stroke="#94A3B8" stroke-width="1.5"/>
+    <line x1="120" y1="504" x2="1148" y2="504" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="424" x2="1148" y2="424" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="120" y1="354" x2="1148" y2="354" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="188" y="508" width="64" height="76" rx="4" fill="#0A3D32"/>
+    <rect x="380" y="468" width="64" height="116" rx="4" fill="#0A3D32"/>
+    <rect x="572" y="424" width="64" height="160" rx="4" fill="#0A3D32"/>
+    <rect x="764" y="384" width="64" height="200" rx="4" fill="#062C24"/>
+    <rect x="956" y="346" width="64" height="238" rx="4" fill="#D4AF37"/>
+    <path d="M220 492 L412 452 L604 404 L796 368 L988 332" fill="none" stroke="#9E7B1B" stroke-width="3"/>
+    <circle cx="220" cy="492" r="5" fill="#D4AF37"/><circle cx="412" cy="452" r="5" fill="#D4AF37"/>
+    <circle cx="604" cy="404" r="5" fill="#D4AF37"/><circle cx="796" cy="368" r="5" fill="#D4AF37"/>
+    <circle cx="988" cy="332" r="6" fill="#062C24" stroke="#D4AF37" stroke-width="2.5"/>
+    <text x="220" y="610" text-anchor="middle" fill="#5C6F68" font-size="13">2023A</text>
+    <text x="412" y="610" text-anchor="middle" fill="#5C6F68" font-size="13">2024A</text>
+    <text x="604" y="610" text-anchor="middle" fill="#5C6F68" font-size="13">2025A</text>
+    <text x="796" y="610" text-anchor="middle" fill="#5C6F68" font-size="13">2026E</text>
+    <text x="988" y="610" text-anchor="middle" fill="#062C24" font-size="13" font-weight="700">2027E 目标</text>
+    </g>
+  </g>
+  <g id="em-ex-src-slot" data-pptx-placeholder="footer" data-pptx-idx="6" data-pptx-bounds="60 678 960 32">
+    <text id="em-ex-src-carrier" data-pptx-carrier="true" x="60" y="698" fill="#5C6F68" font-size="13">{{SOURCE}}</text>
+  </g>
+  <g id="em-ex-pnum-slot" data-pptx-placeholder="slide-number" data-pptx-idx="7" data-pptx-bounds="1120 678 100 32">
+    <text id="em-ex-pnum-carrier" data-pptx-carrier="true" x="1220" y="698" fill="#5C6F68" font-size="14" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

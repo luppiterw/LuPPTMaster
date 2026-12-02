@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Calibri, STKaiti, KaiTi, sans-serif"
+  data-pptx-master="goodnotes_master" data-pptx-master-name="GoodNotes Page"
+  data-pptx-layout="closing" data-pptx-layout-name="Journal Washi Sign-off">
+  <rect id="gn-desk-bg" x="0" y="0" width="1280" height="720" fill="#EFEAE1" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab1" x="1208" y="96" width="44" height="92" rx="8" fill="#FCA5A5" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab2" x="1208" y="204" width="44" height="92" rx="8" fill="#FDE047" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab3" x="1208" y="312" width="44" height="92" rx="8" fill="#86EFAC" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-tab4" x="1208" y="420" width="44" height="92" rx="8" fill="#93C5FD" stroke="#44403C" stroke-width="1.5" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-page" x="40" y="28" width="1180" height="664" rx="18" fill="#FFFDF9" stroke="#D6D3D1" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="gn-grid" d="M 80 44 V 676 M 160 44 V 676 M 240 44 V 676 M 320 44 V 676 M 400 44 V 676 M 480 44 V 676 M 560 44 V 676 M 640 44 V 676 M 720 44 V 676 M 800 44 V 676 M 880 44 V 676 M 960 44 V 676 M 1040 44 V 676 M 1120 44 V 676 M 1200 44 V 676 M 56 84 H 1200 M 56 164 H 1200 M 56 244 H 1200 M 56 324 H 1200 M 56 404 H 1200 M 56 484 H 1200 M 56 564 H 1200 M 56 644 H 1200" fill="none" stroke="#E7E5E4" stroke-width="1" stroke-dasharray="2,6" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="gn-end-card" x="200" y="164" width="856" height="392" rx="24" fill="#FEFCE8" stroke="#44403C" stroke-width="2.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-end-tp1" x="240" y="146" width="148" height="34" fill="#FCA5A5" fill-opacity="0.85" transform="rotate(-12 314 163)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-end-tp2" x="868" y="146" width="148" height="34" fill="#86EFAC" fill-opacity="0.85" transform="rotate(12 942 163)" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="gn-end-hl" x="420" y="288" width="416" height="24" rx="8" fill="#FDE047" fill-opacity="0.8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="gn-end-title-slot" data-pptx-placeholder="title" data-pptx-bounds="260 224 736 112">
+    <text id="gn-end-title-carrier" data-pptx-carrier="true" x="628" y="296" fill="#292524" font-size="48" font-weight="700" text-anchor="middle">{{THANK_YOU}}</text>
+  </g>
+  <g id="gn-end-msg-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="280 356 696 64">
+    <text id="gn-end-msg-carrier" data-pptx-carrier="true" x="628" y="396" fill="#57534E" font-size="22" text-anchor="middle">{{CLOSING_MESSAGE}}</text>
+  </g>
+  <g id="gn-end-contact-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="280 444 696 64">
+    <text id="gn-end-contact-carrier" data-pptx-carrier="true" x="628" y="484" fill="#0369A1" font-size="20" font-weight="700" text-anchor="middle">{{CONTACT_INFO}}</text>
+  </g>
+</svg>

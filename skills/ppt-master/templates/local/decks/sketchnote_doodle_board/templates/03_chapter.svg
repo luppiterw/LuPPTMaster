@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Trebuchet MS, KaiTi, sans-serif"
+  data-pptx-master="sketchnote_master" data-pptx-master-name="Sketchnote Paper"
+  data-pptx-layout="section_header" data-pptx-layout-name="Sketchnote Chapter Cloud">
+  <rect id="sk-paper-bg" x="0" y="0" width="1280" height="720" fill="#FDFCF7" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-outer-sketch" d="M 50 23.5 Q 640.0 19.8 1230 23.2 Q 1255.8 23.2 1253.2 46 Q 1256.0 360.0 1252.8 674 Q 1255.2 699.5 1230 697.0 Q 640.0 700.4 50 696.8 Q 24.2 699.0 27.0 674 Q 24.0 360.0 26.8 46 Q 24.8 20.8 50 23.5 Z" fill="none" stroke="#1F1F1F" stroke-opacity="0.14" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-master-hatch-tl" d="M 52 34 L 58 26 M 60 34 L 66 26 M 68 34 L 74 26 M 76 34 L 82 26" fill="none" stroke="#71717A" stroke-width="1.6" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-master-hatch-br" d="M 1196 696 L 1202 688 M 1204 696 L 1210 688 M 1212 696 L 1218 688 M 1220 696 L 1226 688" fill="none" stroke="#71717A" stroke-width="1.6" stroke-linecap="round" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path id="sk-ch-card" d="M 170 153.5 Q 640.0 149.8 1110 153.2 Q 1141.8 153.2 1139.2 182 Q 1142.0 360.0 1138.8 538 Q 1141.2 569.5 1110 567.0 Q 640.0 570.4 170 566.8 Q 138.2 569.0 141.0 538 Q 138.0 360.0 140.8 182 Q 138.8 150.8 170 153.5 Z" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2.8" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-ch-hatch" d="M 180 152 L 188 142 M 191 152 L 199 142 M 202 152 L 210 142 M 213 152 L 221 142 M 224 152 L 232 142 M 235 152 L 243 142 M 246 152 L 254 142 M 257 152 L 265 142 M 268 152 L 276 142 M 1010 578 L 1018 568 M 1021 578 L 1029 568 M 1032 578 L 1040 568 M 1043 578 L 1051 568 M 1054 578 L 1062 568 M 1065 578 L 1073 568 M 1076 578 L 1084 568 M 1087 578 L 1095 568" fill="none" stroke="#52525B" stroke-width="1.8" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-ch-badge" d="M 220 237.5 Q 274.0 233.8 328 237.2 Q 353.8 237.2 351.2 260 Q 354.0 306.0 350.8 352 Q 353.2 377.5 328 375.0 Q 274.0 378.4 220 374.8 Q 194.2 377.0 197.0 352 Q 194.0 306.0 196.8 260 Q 194.8 234.8 220 237.5 Z" fill="#DDD6FE" stroke="#1F1F1F" stroke-width="2.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-ch-wash" d="M 402 316 Q 574.0 311 756.0 315.5 Q 906 313 912 325.0 Q 917 331.0 904 341 Q 704.0 345 522.0 340.5 Q 388 343 394 330.0 Q 387 324.0 402 316 Z" fill="#CFE8FF" fill-opacity="0.80" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="sk-ch-spark" d="M 184 224 L 173 210 M 178 232 L 162 223 M 176 242 L 160 240" fill="none" stroke="#1F1F1F" stroke-width="2.5" stroke-linecap="round" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="sk-ch-num-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="196 236 156 140">
+    <text id="sk-ch-num-carrier" data-pptx-carrier="true" x="274" y="326" fill="#1F1F1F" font-size="54" font-weight="700" text-anchor="middle">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="sk-ch-title-slot" data-pptx-placeholder="title" data-pptx-bounds="396 224 696 132">
+    <text id="sk-ch-title-carrier" data-pptx-carrier="true" x="396" y="296" fill="#1F1F1F" font-size="46" font-weight="700">{{CHAPTER_TITLE}}</text>
+  </g>
+  <g id="sk-ch-desc-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2" data-pptx-bounds="396 384 696 112">
+    <text id="sk-ch-desc-carrier" data-pptx-carrier="true" x="396" y="426" fill="#3F3F46" font-size="24">{{CHAPTER_DESC}}</text>
+  </g>
+</svg>
