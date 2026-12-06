@@ -26,8 +26,9 @@
 | `luppiterw` | 早期 `v2.3.0` 历史归档备份 | 只读保留，不覆盖 |
 
 > **远端地址说明**：
-> - `origin`：`https://github.com/luppiterw/LuPPTMaster.git`（个人 GitHub 仓库；若终端直连超时，推送时附加 `-c http.proxy=http://127.0.0.1:7897 -c https.proxy=http://127.0.0.1:7897`）
-> - `upstream`：`https://atomgit.com/hugohe3/ppt-master.git`（官方高速镜像，国内直连免代理秒拉）
+> - `origin`：`ssh://git@ssh.github.com:443/luppiterw/LuPPTMaster.git`（个人 GitHub 主远端，走 443 端口 SSH）
+> - `gitcode`：`git@gitcode.com:ImageOrg/LuPPTMaster.git`（个人 GitCode 镜像远端，推送时与 `origin` 同步更新）
+> - `upstream`：`https://atomgit.com/hugohe3/ppt-master.git`（官方 AtomGit 高速镜像，国内直连秒拉；另备 `upstream-github` 跟踪官方 GitHub 源）
 
 ---
 
@@ -93,6 +94,7 @@ git checkout custom-templates
 git fetch upstream main
 git rebase upstream/main
 git push origin custom-templates --force-with-lease
+git push gitcode custom-templates --force-with-lease
 ```
 若发现 `requirements.txt` 有新增依赖，再用虚拟环境执行一次安装即可：
 ```powershell
