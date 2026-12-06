@@ -10,9 +10,11 @@ Upstream (`hugohe3/ppt-master`) lists `/skills/ppt-master/templates/local/` in `
 
 | Branch | Role | Rule |
 |---|---|---|
-| `custom-templates` | Default local working branch (tracks `origin/custom-templates`) | Official codebase + force-tracked `skills/ppt-master/templates/local/**` sources |
+| `custom-templates` | Default local working branch (tracks `origin/custom-templates`, mirrored to `gitcode`) | Official codebase + force-tracked `skills/ppt-master/templates/local/**` sources |
 | `main` | Pure mirror of official `hugohe3/ppt-master:main` | Fast-forward only; never commit personal changes here |
 | `luppiterw` | Historical `v2.3.0` archive | Read-only archive; do not overwrite |
+
+> **Remotes**: `origin` (`ssh://git@ssh.github.com:443/luppiterw/LuPPTMaster.git`), `gitcode` (`git@gitcode.com:ImageOrg/LuPPTMaster.git`), and read-only `upstream` (`https://atomgit.com/hugohe3/ppt-master.git` / `upstream-github`).
 
 ### Hard Invariants (For Humans and AI Agents)
 
@@ -103,4 +105,5 @@ git checkout custom-templates
 git fetch upstream main
 git rebase upstream/main
 git push origin custom-templates --force-with-lease
+git push gitcode custom-templates --force-with-lease
 ```
