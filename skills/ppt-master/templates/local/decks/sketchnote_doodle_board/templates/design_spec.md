@@ -39,6 +39,7 @@ placeholders:
 
 | Role | Color | Application |
 | --- | --- | --- |
+| Primary violet | #8B5CF6 | 手绘章节序号、视觉重点标识与主题主色 |
 | Sketchpad cream | #FDFCF7 | 全稿温暖素描纸感背景 |
 | Marker ink | #1F1F1F | 圆头手绘外框、火柴人涂鸦、手绘箭头与主标题文字 |
 | Lilac marker | #DDD6FE | 标题下划线荧光笔涂抹、Agent 顶标与核心结论高亮块 |

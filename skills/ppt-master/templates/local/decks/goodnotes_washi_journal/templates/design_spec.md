@@ -39,6 +39,7 @@ placeholders:
 
 | Role | Color | Application |
 | --- | --- | --- |
+| Primary amber | #F59E0B | 琥珀黄胶带标签与手账重点强调主色 |
 | Desk linen | #EFEAE1 | 桌面衬底背景 |
 | Cream grid page | #FFFDF9 | 点阵方格手账内页主底色 |
 | Butter sticky | #FEFCE8 | 主便签卡片底色 |
